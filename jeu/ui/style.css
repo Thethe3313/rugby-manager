@@ -201,3 +201,31 @@ th.sortable:hover{color:var(--txt)}
 /* iPhone : encoche et barre d'accueil */
 @supports(padding:max(0px)){#bnav{padding-bottom:env(safe-area-inset-bottom)}body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}}
 .ios-steps{margin:6px 0 6px 18px;padding:0}.ios-steps li{margin:4px 0}
+
+/* ===== Téléphone : plus clair, plus joli, plus facile à toucher ===== */
+.sqc{display:none}
+@media(max-width:700px){
+  :root{--r:14px}
+  .card{border-radius:14px;box-shadow:0 1px 0 rgba(255,255,255,.03),0 6px 18px rgba(0,0,0,.18);padding:14px}
+  .btn{min-height:42px;border-radius:10px}.btn.sm{min-height:34px}
+  h2{font-size:18px}h3{font-size:15px}
+  /* en-tête sur une seule ligne */
+  #top{flex-wrap:nowrap;overflow:hidden;gap:5px;padding:8px 10px}
+  #top .logo{flex:none}#top .sp{display:none}
+  #top .pill{white-space:nowrap;padding:5px 9px}
+  #top .pill:first-of-type+.pill,#top .logo+.pill{min-width:0;max-width:34vw;overflow:hidden;text-overflow:ellipsis}
+  #top.open{flex-wrap:wrap}
+  /* accueil : Continuer et +1 jour sont déjà dans la barre du bas */
+  .hctl>.btn[data-a="go"],.hctl>.btn[data-a="cont"],.hctl>.btn[data-a="tab"]{display:none}
+  .hctl{padding:10px 12px}
+  /* effectif en cartes */
+  .sqt{display:none}.sqc{display:block;margin-top:10px}
+  .pc{display:flex;align-items:center;gap:12px;padding:10px 4px;border-top:1px solid var(--line);cursor:pointer;min-height:56px}
+  .pc:active{background:var(--panel2)}
+  .pcn{flex:none;width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:800;background:var(--panel2);border:1px solid var(--line)}
+  .pcb{flex:1;min-width:0}.pct{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pcs{color:var(--mut);font-size:12px;margin-top:2px}
+  .pcr{flex:none;text-align:right;font-size:12px;font-weight:600}
+  /* lignes cliquables : plus hautes */
+  #main .todo a,#main .todo>div{min-height:44px}
+}
+@media(max-width:700px){.hflex{display:flex;flex-direction:column}.hflex>.hctl{order:9}.hflex>*{order:5}.hflex>.hctl{order:8}#top .pill:nth-of-type(1){max-width:none}}

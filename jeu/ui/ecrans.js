@@ -91,7 +91,7 @@ function todoCard(){
 }
 function viewHome(){
   const m=ME(),nm=myNextMatch(),nx=nm&&(G.phase==='access'||nm.d)?nm.f:null;
-  let h=`<div class="card row"><button class="btn ${UI.adv?'bad':''}" data-a="go">${UI.adv?'■ Stop':'Continuer ▶'} <span style="font-weight:400">${UI.adv?'':'(jusqu’au prochain match ou message important)'}</span></button><button class="btn sec" data-a="cont" ${UI.adv?'disabled':''}>+1 jour</button>${G.liveWait&&!UI.adv?'<button class="btn" data-a="openPre">🏉 Jour de match : y aller</button>':''}<span class="row" style="gap:6px"><input type="date" id="gd" value="${UI.gd||dAdd(G.date,7)}" min="${dAdd(G.date,1)}" style="background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:5px;padding:4px 6px"><button class="btn sec" data-a="goUntil" ${UI.adv?'disabled':''} title="Les jours défilent jusqu’à cette date ; tes matchs sont simulés (sans direct)">⏩ Aller à cette date</button></span>${unread()?`<button class="btn sec" data-a="tab" data-t="mail">✉ ${unread()} message(s) non lu(s)</button>`:''}</div>`;
+  let h=`<div class="card row hctl"><button class="btn ${UI.adv?'bad':''}" data-a="go">${UI.adv?'■ Stop':'Continuer ▶'} <span style="font-weight:400">${UI.adv?'':'(jusqu’au prochain match ou message important)'}</span></button><button class="btn sec" data-a="cont" ${UI.adv?'disabled':''}>+1 jour</button>${G.liveWait&&!UI.adv?'<button class="btn" data-a="openPre">🏉 Jour de match : y aller</button>':''}<span class="row" style="gap:6px"><input type="date" id="gd" value="${UI.gd||dAdd(G.date,7)}" min="${dAdd(G.date,1)}" style="background:var(--panel2);color:var(--txt);border:1px solid var(--line);border-radius:5px;padding:4px 6px"><button class="btn sec" data-a="goUntil" ${UI.adv?'disabled':''} title="Les jours défilent jusqu’à cette date ; tes matchs sont simulés (sans direct)">⏩ Aller à cette date</button></span>${unread()?`<button class="btn sec" data-a="tab" data-t="mail">✉ ${unread()} message(s) non lu(s)</button>`:''}</div>`;
   h+=todoCard();
   if(nx){
     const home=nx.h===m.id,o=C(home?nx.a:nx.h);
@@ -109,7 +109,7 @@ function viewHome(){
   if(G.coach&&G.obj&&G.obj.w)h+=`<div class="card"><div class="row" style="justify-content:space-between"><h3 style="margin:0">Direction</h3><button class="btn sec sm" data-a="tab" data-t="career">Ma carrière</button></div>${confBar(G.coach.board,'Confiance du président')}${confBar(G.coach.fans,'Supporters')}${goalsHTML()}</div>`;
   h+=`<div class="grid g2"><div class="card"><h3>Classement ${LEAGUES[m.lg].name}</h3><table><tr><th>#</th><th>Club</th><th class="n">J</th><th class="n">Pts${hp('pts')}</th></tr>${tb.map((r,i)=>({r,i})).filter(x=>x.i<6||x.r.id===m.id).map(x=>`<tr class="${x.r.id===m.id?'me':''}"><td>${x.i+1}</td><td>${clubLink(x.r.id,C(x.r.id).short)}${jiffPenTag(x.r.id)}</td><td class="n">${x.r.j}</td><td class="n"><b>${x.r.pts}</b></td></tr>`).join('')}</table></div>
   <div class="card"><h3>Actualités</h3>${G.news.slice(0,9).map(n=>`<p>• ${n}</p>`).join('')}</div></div>`;
-  return h;
+  return `<div class="hflex">${h}</div>`;
 }
 function viewOffseason(){
   const m=ME(),s=G.summary;

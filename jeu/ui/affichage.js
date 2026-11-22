@@ -112,3 +112,10 @@ function iphoneCard(){
   <ol class="ios-steps"><li>Ouvre le jeu dans <b>Safari</b> : <span class="mut">thethe3313.github.io/rugby-manager</span>${web?'':' (pas depuis un fichier)'}.</li><li>Touche le bouton <b>Partager</b> (le carré avec la flèche vers le haut).</li><li>Choisis <b>Sur l’écran d’accueil</b>, puis <b>Ajouter</b>.</li></ol>`}
   <p class="mut">Important : sur iPhone, si tu n’installes pas le jeu, Safari peut effacer la partie après environ une semaine sans l’ouvrir. Installé sur l’écran d’accueil, elle est conservée. Par précaution, utilise de temps en temps <b>Exporter</b> (carte Sauvegarde, juste en dessous) et garde le fichier dans l’app Fichiers ou iCloud Drive.</p></div>`;
 }
+
+// Effectif sur téléphone : une carte par joueur (note en grand, poste, âge, forme, état)
+function squadCard(p){
+  const n=Math.round(ovr(p)),st=p.inj>0||away(p)||p.ret?injTxt(p):`<span class="${formeCls(p.forme)}">${Math.round(p.forme)} %</span>`;
+  const tags=`${jiffTag(p)}${p.list?' <span class="warn">€</span>':''}${p.loanList?' 🔁':''}${p.loan?' <span class="mut">⬅ prêt</span>':''}${p.ctr<=1?' <span class="warn">⏳</span>':''}`;
+  return `<div class="pc" data-a="player" data-id="${p.id}"><div class="pcn ${oc(n)}">${n}</div><div class="pcb"><div class="pct">${p.name}${tags}</div><div class="pcs">${posLS(p)} · ${p.age} ans${potMode()==='hide'?'':' · pot. '+Math.round(p.pot||n)} · ${p.st.tit||0}/${p.st.mj} matchs</div></div><div class="pcr">${st}</div></div>`;
+}
