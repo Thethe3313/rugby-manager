@@ -45,6 +45,7 @@ const SCREENS={
   install:"ME().budget=4000;facBuy('ent');G.tab='fac'",
   exjoueur:"for(const p of ME().squad.filter(p=>['PIL','TAL','2L','3L'].includes(p.g)).sort((a,b)=>ovr(b)-ovr(a)).slice(0,2))retiredToStaff(p,ME());G.staffPool=G.staffPool.filter(s=>!s.ex||s.ex.me||1);G.tab='staff';UI.srole='av';UI.modal={type:'staff'}",
   notematch:"G.settings=G.settings||{};G.settings.live='off';let mm=null;for(let i=0;i<20&&!mm;i++)mm=advance('day');G.lastMatch=mm;UI.mtab='notes';UI.modal={type:'match'}",
+  iphone:"G.tab='settings';setTimeout(()=>{const e=document.querySelector('.ios-steps');if(e)e.scrollIntoView({block:'center'})},300)",
   jokerfiche:"const p=ME().squad.filter(p=>ovr(p)>70)[3];p.inj=130;G.tab='squad';UI.modal={type:'player'};UI.pid=p.id",
   jokermodal:"const p=ME().squad.filter(p=>ovr(p)>70)[3];p.inj=130;G.tab='squad';UI.modal={type:'joker'};UI.jid=p.id",
   ferte:"G.tab='squad';UI.modal={type:'player'};UI.pid=(ME().squad.find(p=>p.name==='Mathis Ferté')||ME().squad[0]).id",

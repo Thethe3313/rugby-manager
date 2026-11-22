@@ -197,3 +197,7 @@ th.sortable:hover{color:var(--txt)}
 :root[data-theme="light"] .overlay{background:#0006}
 :root[data-size="large"] body{font-size:16px}:root[data-size="xl"] body{font-size:18px}
 .jf{display:inline-block;margin-left:5px;padding:0 4px;border-radius:4px;background:var(--panel2);border:1px solid var(--line);color:var(--acc);font-size:10px;font-weight:700;vertical-align:1px}
+
+/* iPhone : encoche et barre d'accueil */
+@supports(padding:max(0px)){#bnav{padding-bottom:env(safe-area-inset-bottom)}body{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}}
+.ios-steps{margin:6px 0 6px 18px;padding:0}.ios-steps li{margin:4px 0}

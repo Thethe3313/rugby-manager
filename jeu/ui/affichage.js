@@ -103,3 +103,12 @@ function awardsCard(){
   const me=x=>x&&x.me?' class="ok"':'',ln=(l,x)=>x?`<tr><td>${l}</td><td${me(x)}><b>${x.n}</b> <span class="mut">(${x.c})</span></td><td class="n">${l.includes('marqueur')?x.es+' essais':x.avg+'/10'}</td></tr>`:'';
   return `<div class="card"><h3>🏅 Trophées ${A.s}</h3><table>${ln('Meilleur joueur',A.best)}${ln('Révélation',A.rev)}${ln('Meilleur marqueur d’essais',A.tr)}<tr><td>Entraîneur de l’année</td><td${A.coachMe?' class="ok"':''}><b>${A.coach||'—'}</b>${A.coachMe?' 🎉':''}</td><td></td></tr></table><h4>Équipe type</h4><div class="mut">${A.xv.map(x=>`<span${me(x)}>${x.no}. ${x.n} (${x.c})</span>`).join(' · ')}</div></div>`;
 }
+
+// Installer le jeu sur l'écran d'accueil de l'iPhone (gratuit, sans App Store) : Réglages › Sauvegarde
+function iphoneCard(){
+  const inst=!!(navigator.standalone||(window.matchMedia&&matchMedia('(display-mode: standalone)').matches));
+  const web=/^https?:$/.test(location.protocol);
+  return `<div class="card"><h2>📱 Sur iPhone (gratuit)</h2>${inst?'<p class="ok">✔ Le jeu est installé sur ton écran d’accueil : il s’ouvre en plein écran, comme une appli.</p>':`<p>Pas besoin de l’App Store : tu peux installer le jeu comme une appli, gratuitement.</p>
+  <ol class="ios-steps"><li>Ouvre le jeu dans <b>Safari</b> : <span class="mut">thethe3313.github.io/rugby-manager</span>${web?'':' (pas depuis un fichier)'}.</li><li>Touche le bouton <b>Partager</b> (le carré avec la flèche vers le haut).</li><li>Choisis <b>Sur l’écran d’accueil</b>, puis <b>Ajouter</b>.</li></ol>`}
+  <p class="mut">Important : sur iPhone, si tu n’installes pas le jeu, Safari peut effacer la partie après environ une semaine sans l’ouvrir. Installé sur l’écran d’accueil, elle est conservée. Par précaution, utilise de temps en temps <b>Exporter</b> (carte Sauvegarde, juste en dessous) et garde le fichier dans l’app Fichiers ou iCloud Drive.</p></div>`;
+}

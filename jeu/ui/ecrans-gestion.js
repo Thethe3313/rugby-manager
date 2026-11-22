@@ -108,6 +108,7 @@ function viewSettings(){
   ${[['ask','Proposer le match en direct','la veille de chaque match, tu choisis : direct ou résultat immédiat'],['off','Toujours le résultat immédiat','les matchs sont simulés sans t\'arrêter']].map(([v,t,d])=>`<p><label style="cursor:pointer"><input type="radio" name="live" data-a="setLive" data-v="${v}" ${(G.settings&&G.settings.live||'ask')===v?'checked':''}> <b>${t}</b> <span class="mut">— ${d}</span></label></p>`).join('')}
   <h3>Délégation à l’adjoint</h3>${delegBlock()}<h3>Tutoriel</h3><p><button class="btn sec sm" data-a="tutoReset">Revoir le tutoriel</button> <span class="mut">— la visite guidée des écrans principaux, en 5 étapes</span></p></div>
   <div class="card"><h2>🎵 Musique</h2>${musicCard()}</div>
+  ${iphoneCard()}
   <div class="card"><h2>💾 Sauvegarde</h2><h3 style="margin-top:14px">Sauvegarde</h3>
   <p class="row"><button class="btn sec" data-a="exportSave">⬇ Exporter ma partie dans un fichier</button><label class="btn sec">⬆ Importer une partie<input type="file" accept=".json,application/json" data-a="importSave" hidden></label></p>
   <p class="mut">La partie est enregistrée dans le navigateur utilisé. Pour la retrouver dans un autre navigateur (ou dans l'appli), exporte-la ici puis importe le fichier là-bas. C'est aussi une bonne copie de secours.</p></div></div>`;
