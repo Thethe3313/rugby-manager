@@ -101,11 +101,11 @@ for(const sc of list){
     // Edge sans fenêtre a une largeur minimale (~500 px) : le format téléphone passe par un cadre (iframe) de la bonne largeur
     const fr=path.join(OUT,'_'+sc+'-'+sz+'.html');
     fs.writeFileSync(fr,'<!doctype html><body style="margin:0;background:#000"><iframe src="_'+sc+'.html" style="border:0;width:'+w+'px;height:'+h+'px;display:block"></iframe></body>');
-    execFileSync(EDGE,['--headless=new','--user-data-dir='+prof,'--hide-scrollbars','--virtual-time-budget=4000','--window-size='+Math.max(w,520)+','+h,'--screenshot='+png,'file:///'+fr.replace(/\\/g,'/')],{stdio:'ignore'});
+    execFileSync(EDGE,['--headless=new','--no-first-run','--disable-gpu','--user-data-dir='+prof,'--hide-scrollbars','--virtual-time-budget=4000','--window-size='+Math.max(w,520)+','+h,'--screenshot='+png,encodeURI('file:///'+fr.replace(/\\/g,'/'))],{stdio:'ignore'});
     fs.unlinkSync(fr);
     console.log('✓',path.basename(png));
   }
   fs.unlinkSync(f);
 }
-fs.rmSync(prof,{recursive:true,force:true});
+try{fs.rmSync(prof,{recursive:true,force:true,maxRetries:5,retryDelay:500})}catch(e){} // Edge garde parfois son profil temporaire verrouillé
 console.log('Captures dans',OUT);

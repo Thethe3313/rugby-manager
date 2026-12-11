@@ -175,7 +175,8 @@ function viewCal(){
   const m=ME(),L=G.L[m.lg];
   let h=`<div class="card"><h2>Calendrier & résultats · ${LEAGUES[m.lg].name}</h2>`;
   const mine=L.fixtures.map((r,i)=>{const f=r.find(x=>x[0]===m.id||x[1]===m.id);return{i,f,res:L.results[i]}});
-  h+=`<table><tr><th class="hm">J</th><th>Date</th><th>Domicile</th><th class="n">Score</th><th>Extérieur</th></tr>${mine.map(x=>{
+  h+=`<div class="sqc">${mine.map(x=>{if(!x.f)return `<div class="mc"><div class="pcb mut">${fmtD(L.dates[x.i])} · Au repos</div></div>`;const rs=x.res&&x.res.find(r=>r.h===x.f[0]);return matchCard(L.dates[x.i],'J'+(x.i+1),x.f[0],x.f[1],rs?rs.sh:null,rs?rs.sa:null,x.i===L.week&&L.phase==='regular')}).join('')}</div>`;
+  h+=`<table class="sqt"><tr><th class="hm">J</th><th>Date</th><th>Domicile</th><th class="n">Score</th><th>Extérieur</th></tr>${mine.map(x=>{
     if(!x.f)return `<tr><td class="hm">${x.i+1}</td><td>${fmtD(L.dates[x.i])}</td><td colspan="3" class="mut">Au repos (nombre impair de clubs dans la poule)</td></tr>`;
     const rs=x.res&&x.res.find(r=>r.h===x.f[0]);
     return `<tr class="${x.i===L.week&&L.phase==='regular'?'me':''}"><td class="hm">${x.i+1}</td><td>${fmtD(L.dates[x.i])}</td><td>${C(x.f[0]).short}</td><td class="n"><b>${rs?rs.sh+' - '+rs.sa:'—'}</b></td><td>${C(x.f[1]).short}</td></tr>`}).join('')}</table></div>`;
@@ -183,8 +184,10 @@ function viewCal(){
   for(const k of['cc','ch']){const cup=G.cups&&G.cups[k],p=cup&&cup.pools.find(p=>p.teams.includes(m.id));if(!p)continue;
     const res=(r,f)=>{const x=(cup.res[r]||{m:[]}).m.find(y=>y.h===f.h&&y.a===f.a);return x?x.sh+' - '+x.sa:'—'};
     const rows=p.fx.map((fx,r)=>{const f=fx.find(x=>involves(x,m.id));return `<tr><td>Poule J${r+1}</td><td>${fmtD(cup.dates[r])}</td><td>${C(f.h).short}</td><td class="n"><b>${res(r,f)}</b></td><td>${C(f.a).short}</td></tr>`});
+    const cards=p.fx.map((fx,r)=>{const f=fx.find(x=>involves(x,m.id)),x=(cup.res[r]||{m:[]}).m.find(y=>y.h===f.h&&y.a===f.a);return matchCard(cup.dates[r],'Poule J'+(r+1),f.h,f.a,x?x.sh:null,x?x.sa:null)});
+    if(cup.ko)for(const r of cup.ko.res){const y=r.m.find(y=>involves(y,m.id));if(y)cards.push(matchCard(cup.dates[4+r.stage],KONAME[r.stage],y.h,y.a,y.sh,y.sa))}
     if(cup.ko)for(const r of cup.ko.res){const x=r.m.find(y=>involves(y,m.id));if(x)rows.push(`<tr><td>${KONAME[r.stage]}</td><td>${fmtD(cup.dates[4+r.stage])}</td><td>${C(x.h).short}</td><td class="n"><b>${x.sh} - ${x.sa}</b></td><td>${C(x.a).short}</td></tr>`)}
-    h+=`<div class="card"><h2>${cup.name}</h2><table><tr><th>Tour</th><th>Date</th><th>Domicile</th><th class="n">Score</th><th>Extérieur</th></tr>${rows.join('')}</table></div>`}
+    h+=`<div class="card"><h2>${cup.name}</h2><div class="sqc">${cards.join('')}</div><table class="sqt"><tr><th>Tour</th><th>Date</th><th>Domicile</th><th class="n">Score</th><th>Extérieur</th></tr>${rows.join('')}</table></div>`}
   for(const lg of lgs()){const po=G.L[lg].po;if(po&&po.res.length)h+=`<div class="card"><h2>Phases finales · ${LEAGUES[lg].name}</h2>`+po.res.map(r=>`<h3>${poName(lg,r.stage)} · ${fmtD(G.L[lg].poDates[r.stage])}</h3>`+r.m.map(x=>`<p>${C(x.h).short} <b>${x.sh} - ${x.sa}</b> ${C(x.a).short}</p>`).join('')).join('')+(po.champ?`<p>🏆 <b>${C(po.champ).name}</b></p>`:'')+'</div>'}
   const done=L.results.map((r,i)=>({r,i})).filter(x=>x.r).slice(-1)[0];
   if(done)h+=`<div class="card"><h3>Tous les résultats de la journée ${done.i+1}</h3>${done.r.map(x=>`<p>${C(x.h).short} <b>${x.sh} - ${x.sa}</b> ${C(x.a).short}</p>`).join('')}</div>`;
@@ -201,21 +204,21 @@ function viewAMTable(k){
   const A=G.AMD[k],m=ME(),mine=m.lg===k&&G.L[k],n=A.clubs.length+(mine?clubsIn(k).length:0);
   const rule=k==='f1'&&G.season===1?'Réforme de la FFR : les 6 premiers de chaque poule et 2 clubs classés 7es montent en Nationale 2 (qui passe à 48 clubs) ; les autres forment la nouvelle Nationale 3.':`Les mieux classés montent en ${LEAGUES[amUp(k)].name} (le 1er de chaque poule, et d'autres si la division du dessus manque de clubs)${amDown(k)?', les derniers descendent en '+LEAGUES[amDown(k)].name:''}.`;
   return `<div class="card"><div class="row"><h2 style="margin:0">Classement</h2>${lgBtns(k)}</div>
-  <p class="mut">${LEAGUES[k].name} ${seasonLabel()} : ${n} clubs en ${A.poules} poule(s). Seul le niveau des clubs compte, sauf dans ta poule qui se joue en vrai. ${rule}${k[0]==='r'?' Deux ligues seulement : Nouvelle-Aquitaine et Provence-Alpes-Côte d’Azur (poules tirées dans chaque ligue).':''}</p></div>
+  ${foldPhone('ℹ️ Règles du classement',`<p class="mut">${LEAGUES[k].name} ${seasonLabel()} : ${n} clubs en ${A.poules} poule(s). Seul le niveau des clubs compte, sauf dans ta poule qui se joue en vrai. ${rule}${k[0]==='r'?' Deux ligues seulement : Nouvelle-Aquitaine et Provence-Alpes-Côte d’Azur (poules tirées dans chaque ligue).':''}</p>`)}</div>
   <div class="grid g2r">${[...Array(A.poules)].map((_,i)=>{const own=mine&&m.poule===i;return `<div class="card" style="margin:0"><h3>${A.preg&&A.preg[i]?REGNAME[A.preg[i]]+' · p':'P'}oule ${i+1}${own?' (la tienne)':''}</h3>${tableRows(own?sortedTable(k):amSorted(k,i),m.id,k==='f1'&&G.season===1?6:1,0)}</div>`}).join('')}</div>${palmaresHTML()}`;
 }
 // Championnat espoirs
 function viewESPTable(lg){
   const E=G.ESP;
   return `<div class="card"><div class="row"><h2 style="margin:0">Classement</h2>${lgBtns('esp_'+lg)}</div>
-  <p class="mut">${ESPLG[lg]} ${seasonLabel()} : ${E.phase==='regular'?`journée ${E.week+1}/${E.fixtures.length}`:'terminé'}. Les matchs sont simulés d'après le niveau des 15 meilleurs espoirs de chaque club ; les espoirs qui jouent progressent plus vite.</p>
+  ${foldPhone('ℹ️ Règles du classement',`<p class="mut">${ESPLG[lg]} ${seasonLabel()} : ${E.phase==='regular'?`journée ${E.week+1}/${E.fixtures.length}`:'terminé'}. Les matchs sont simulés d'après le niveau des 15 meilleurs espoirs de chaque club ; les espoirs qui jouent progressent plus vite.</p>`)}
   ${tableRows(espSorted(lg),ME().id,0,0)}</div>${E.last&&E.last.length?`<div class="card"><h3>Dernière journée</h3>${E.last.filter(x=>E.poules[lg].includes(x.h)).map(x=>`<p>${clubLink(x.h,C(x.h).short)} <b>${x.sh} - ${x.sa}</b> ${clubLink(x.a,C(x.a).short)}</p>`).join('')}</div>`:''}`;
 }
 // Classement d'un championnat étranger (URC, Premiership)
 function viewXLTable(lg){
   const L=G.XL[lg],tb=xlSorted(L),n=XLEAGUES[lg].po,P=XLPO[n];
   return `<div class="card"><div class="row"><h2 style="margin:0">Classement</h2>${lgBtns(lg)}</div>
-  <p class="mut">${L.name} ${seasonLabel()} : ${L.phase==='regular'?`journée ${L.week+1}/${L.fixtures.length}`:L.phase==='playoffs'?P[L.po.stage]:'terminé'}. Victoire 4 pts · nul 2 · bonus offensif (4 essais ou plus) +1 · bonus défensif (défaite de 7 pts ou moins) +1. Les ${n} premiers vont en phases finales.${XLEAGUES[lg].euro?' Les 8 premiers jouent la Champions Cup la saison suivante, les autres la Challenge Cup.':''}</p>
+  ${foldPhone('ℹ️ Règles du classement',`<p class="mut">${L.name} ${seasonLabel()} : ${L.phase==='regular'?`journée ${L.week+1}/${L.fixtures.length}`:L.phase==='playoffs'?P[L.po.stage]:'terminé'}. Victoire 4 pts · nul 2 · bonus offensif (4 essais ou plus) +1 · bonus défensif (défaite de 7 pts ou moins) +1. Les ${n} premiers vont en phases finales.${XLEAGUES[lg].euro?' Les 8 premiers jouent la Champions Cup la saison suivante, les autres la Challenge Cup.':''}</p>`)}
   <table><tr><th>#</th><th>Club</th><th class="n">J</th><th class="n">G</th><th class="n">N</th><th class="n">P</th><th class="n">Diff${hp('diff')}</th><th class="n hm">Bonus${hp('bonus')}</th><th class="n">Pts${hp('pts')}</th></tr>${tb.map((r,i)=>`<tr class="${i<n?'q':''}"><td>${i+1}</td><td>${clubLink(r.id,C(r.id).name)}${jiffPenTag(r.id)}</td><td class="n">${r.j}</td><td class="n">${r.g}</td><td class="n">${r.n}</td><td class="n">${r.p}</td><td class="n">${r.pf-r.pa}</td><td class="n hm">${r.bo}</td><td class="n"><b>${r.pts}</b></td></tr>`).join('')}</table></div>
   ${L.po&&L.po.res.length?`<div class="card"><h2>Phases finales</h2>${L.po.res.map(r=>`<h3>${P[r.stage]}</h3>`+r.m.map(x=>`<p>${C(x.h).short} <b>${x.sh} - ${x.sa}</b> ${C(x.a).short}</p>`).join('')).join('')}${L.champ?`<p>🏆 <b>${C(L.champ).name}</b></p>`:''}</div>`:''}`;
 }
@@ -228,12 +231,12 @@ function viewTable(){
   if(UI.lg&&G.XL&&G.XL[UI.lg])return viewXLTable(UI.lg);
   if((UI.lg||ME().lg)==='n2'&&G.L.n2){const P=G.L.n2.poules;
     return `<div class="card"><div class="row"><h2 style="margin:0">Classement</h2>${lgBtns('n2')}</div>
-    <p class="mut">Nationale 2 : ${P} poules de 12. Victoire 4 pts · nul 2 · bonus offensif (3 essais de plus) +1 · bonus défensif (défaite de 5 pts ou moins) +1. ${P===2?'Les 2 premiers de chaque poule vont en quarts de finale, les 3e à 6e en barrages.':'Les 4 premiers de chaque poule vont en 8es de finale.'} Les 2 finalistes montent en Nationale.${clubsIn('n2').length>=N2SIZE?' Le dernier de chaque poule descend en Nationale 3.':' Pas de descente cette saison (réforme de la FFR).'}</p></div>
+    ${foldPhone('ℹ️ Règles du classement',`<p class="mut">Nationale 2 : ${P} poules de 12. Victoire 4 pts · nul 2 · bonus offensif (3 essais de plus) +1 · bonus défensif (défaite de 5 pts ou moins) +1. ${P===2?'Les 2 premiers de chaque poule vont en quarts de finale, les 3e à 6e en barrages.':'Les 4 premiers de chaque poule vont en 8es de finale.'} Les 2 finalistes montent en Nationale.${clubsIn('n2').length>=N2SIZE?' Le dernier de chaque poule descend en Nationale 3.':' Pas de descente cette saison (réforme de la FFR).'}</p>`)}</div>
     <div class="grid g2r">${[...Array(P)].map((_,i)=>`<div class="card" style="margin:0"><h3>Poule ${i+1}</h3>${tableRows(sortedTable('n2',i),ME().id,6,clubsIn('n2').length>=N2SIZE?1:0)}</div>`).join('')}</div>${palmaresHTML()}`}
   const m=ME(),lg=UI.lg&&G.L[UI.lg]?UI.lg:m.lg,tb=sortedTable(lg),n=tb.length;
   const rule=lg==='nat'?`Les 6 premiers sont qualifiés pour les phases finales : le champion monte en Pro D2, le finaliste joue un barrage chez le 15e de Pro D2.${clubsIn('nat').length>=NATSIZE?' Les 2 derniers descendent en Nationale 2.':' Pas de descente cette saison (la Nationale passe à 16 clubs).'}`:lg==='t14'?"Les 6 premiers sont qualifiés pour les phases finales. Le 13e joue un barrage d'accession, le 14e descend en Pro D2.":"Les 6 premiers sont qualifiés pour les phases finales (le champion monte en Top 14). Le 15e joue un barrage, le 16e descend en Nationale.";
   return `<div class="card"><div class="row"><h2 style="margin:0">Classement</h2>${lgBtns(lg)}</div>
-  <p class="mut">Victoire 4 pts · nul 2 · bonus offensif (3 essais de plus que l'adversaire) +1 · bonus défensif (défaite de 5 pts ou moins) +1. ${rule}</p>
+  ${foldPhone('ℹ️ Règles du classement',`<p class="mut">Victoire 4 pts · nul 2 · bonus offensif (3 essais de plus que l'adversaire) +1 · bonus défensif (défaite de 5 pts ou moins) +1. ${rule}</p>`)}
   <table><tr><th>#</th><th>Club</th><th class="n">J</th><th class="n hm">G</th><th class="n hm">N</th><th class="n hm">P</th><th class="n hm">PP</th><th class="n hm">PC</th><th class="n">Diff${hp('diff')}</th><th class="n hm">Bonus${hp('bonus')}</th><th class="n">Pts${hp('pts')}</th></tr>
   ${tb.map((r,i)=>`<tr class="${r.id===m.id?'me':''} ${i<6?'q':''}"><td>${i+1}${(lg==='t14'||lg==='pd2'||n>=NATSIZE)&&i>=n-2?(i===n-1||lg==='nat'?' ⬇':' ⚠'):''}</td><td>${clubLink(r.id,C(r.id).name)}${jiffPenTag(r.id)}</td><td class="n">${r.j}</td><td class="n hm">${r.g}</td><td class="n hm">${r.n}</td><td class="n hm">${r.p}</td><td class="n hm">${r.pf}</td><td class="n hm">${r.pa}</td><td class="n">${r.pf-r.pa}</td><td class="n hm">${r.bo}</td><td class="n"><b>${r.pts}</b></td></tr>`).join('')}</table></div>
   ${palmaresHTML()}`;

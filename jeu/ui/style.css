@@ -229,3 +229,29 @@ th.sortable:hover{color:var(--txt)}
   #main .todo a,#main .todo>div{min-height:44px}
 }
 @media(max-width:700px){.hflex{display:flex;flex-direction:column}.hflex>.hctl{order:9}.hflex>*{order:5}.hflex>.hctl{order:8}#top .pill:nth-of-type(1){max-width:none}}
+
+/* ===== Téléphone, suite : mercato, calendrier, fiche joueur, règles repliées ===== */
+.xclose{display:none}
+@media(max-width:700px){
+  /* mercato : filtres sur deux colonnes, joueurs en cartes */
+  .mfl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:6px}
+  .mfl>*{width:100%;min-width:0!important;min-height:40px;border-radius:10px!important;box-sizing:border-box}
+  .mfl>input{grid-column:1/-1}
+  .pcn.mk{width:52px;font-size:14px}
+  .pc .pcr{display:flex;flex-direction:column;gap:5px;align-items:stretch}
+  /* calendrier */
+  .mc{display:flex;align-items:center;gap:12px;padding:9px 4px;border-top:1px solid var(--line);min-height:54px;cursor:pointer}
+  .mc.next{background:rgba(46,169,107,.14);border-radius:10px;border-left:3px solid var(--acc);padding-left:8px}
+  .mcd{flex:none;width:46px;text-align:center;line-height:1.15}.mcd b{display:block;font-size:19px}.mcd span{font-size:11px;color:var(--mut)}
+  .mcs{flex:none;white-space:nowrap}
+  /* fiche joueur : les chiffres clés en haut, attributs sur deux colonnes, fermer sans descendre */
+  .tiles{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;margin:4px 0 10px}
+  .tiles>div{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:7px 4px;text-align:center}
+  .tiles b{display:block;font-size:17px}.tiles span{font-size:11px;color:var(--mut)}
+  .sqt-p{display:none}
+  .atg{grid-template-columns:1fr 1fr!important;gap:4px 14px!important}.atg td{padding:4px 0;white-space:normal}
+  .xclose{display:block;position:sticky;top:0;float:right;z-index:2;margin:0 0 4px 8px}
+  /* explications repliées */
+  details.fold{margin:8px 0;border:1px solid var(--line);border-radius:10px;padding:0 10px}
+  details.fold summary{cursor:pointer;padding:9px 0;color:var(--mut);font-size:13px}
+}

@@ -16,9 +16,9 @@ function viewCups(){
   const m=ME(),k=UI.cup||(G.cups.ch.pools.some(p=>p.teams.includes(m.id))?'ch':'cc'),cup=G.cups[k];
   const mine=G.cups.cc.pools.some(p=>p.teams.includes(m.id))?'cc':G.cups.ch.pools.some(p=>p.teams.includes(m.id))?'ch':null;
   return `<div class="card"><div class="row"><h2 style="margin:0">Coupes d'Europe</h2>${['cc','ch'].map(x=>`<button class="btn sm ${x===k?'':'sec'}" data-a="cupsel" data-k="${x}">${G.cups[x].name}</button>`).join('')}</div>
-  <p class="mut">${mine?`${ME().name} dispute la <b>${G.cups[mine].name}</b>. `:'Ton club ne dispute pas de coupe d\'Europe cette saison (il faut finir dans le Top 14 : les 8 premiers jouent la Champions Cup, les autres la Challenge Cup). '}
+  ${foldPhone('ℹ️ Format et dates',`<p class="mut">${mine?`${ME().name} dispute la <b>${G.cups[mine].name}</b>. `:'Ton club ne dispute pas de coupe d\'Europe cette saison (il faut finir dans le Top 14 : les 8 premiers jouent la Champions Cup, les autres la Challenge Cup). '}
   ${cup.name} : <b>${cupLabel(cup)}</b>. Poules de 6, 4 matchs par club (pas contre son compatriote). Victoire 4 pts, nul 2, bonus offensif = 3 essais de plus que l'adversaire, bonus défensif = défaite de 7 points ou moins. Les 4 premiers de chaque poule vont en 8es de finale${k==='cc'?' ; le 5e est reversé en Challenge Cup':', rejoints par les 4 cinquièmes de Champions Cup'}.</p>
-  <p class="mut">Dates : poules les ${cup.dates.slice(0,4).map(d=>fmtD(d)).join(', ')} · 8es ${fmtD(cup.dates[4])} · quarts ${fmtD(cup.dates[5])} · demies ${fmtD(cup.dates[6])} · finale ${fmtD(cup.dates[7])}.</p></div>
+  <p class="mut">Dates : poules les ${cup.dates.slice(0,4).map(d=>fmtD(d)).join(', ')} · 8es ${fmtD(cup.dates[4])} · quarts ${fmtD(cup.dates[5])} · demies ${fmtD(cup.dates[6])} · finale ${fmtD(cup.dates[7])}.</p>`)}</div>
   ${koHTML(cup)}
   <div class="grid g2r">${cup.pools.map((p,i)=>`<div class="card" style="margin:0">${poolHTML(p,i)}</div>`).join('')}</div>`;
 }

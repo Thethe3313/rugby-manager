@@ -33,7 +33,7 @@ function attrSimple(p){
 function attrTable(p){
   const kn=knowOf(p);if(kn===0)return '<p class="mut">Attributs inconnus : fais observer ce joueur par ton recruteur.</p>';
   const av=(k)=>kn>=2?null:[Math.max(1,Math.floor(p[k]-1)),Math.min(20,Math.ceil(p[k]+1))]; // connaissance 1 : fourchette de 2 points
-  return `<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px">${['T','M','P'].map(g=>`<div><h3 style="margin:4px 0">${AGRP[g]}</h3><table>${ATTRS.filter(a=>a[2]===g).map(([k,l])=>`<tr><td>${(W[p.g][k]||0)>=.1?'<b>'+l+'</b>':l}</td><td class="n ${ac(p[k])}"><b>${av(k)?av(k).join('-'):Math.round(p[k])}</b></td></tr>`).join('')}</table></div>`).join('')}</div><p class="mut">Attributs sur 20. En gras : les plus importants pour son poste. Ils forment sa note sur 99.</p>`;
+  return `<div class="grid atg" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px">${['T','M','P'].map(g=>`<div><h3 style="margin:4px 0">${AGRP[g]}</h3><table>${ATTRS.filter(a=>a[2]===g).map(([k,l])=>`<tr><td>${(W[p.g][k]||0)>=.1?'<b>'+l+'</b>':l}</td><td class="n ${ac(p[k])}"><b>${av(k)?av(k).join('-'):Math.round(p[k])}</b></td></tr>`).join('')}</table></div>`).join('')}</div><p class="mut">Attributs sur 20. En gras : les plus importants pour son poste. Ils forment sa note sur 99.</p>`;
 }
 
 // Bulles d'aide : « ? » cliquable (toucher sur téléphone) qui explique un terme ; le texte s'affiche en bas de l'écran
@@ -111,6 +111,23 @@ function iphoneCard(){
   return `<div class="card"><h2>📱 Sur iPhone (gratuit)</h2>${inst?'<p class="ok">✔ Le jeu est installé sur ton écran d’accueil : il s’ouvre en plein écran, comme une appli.</p>':`<p>Pas besoin de l’App Store : tu peux installer le jeu comme une appli, gratuitement.</p>
   <ol class="ios-steps"><li>Ouvre le jeu dans <b>Safari</b> : <span class="mut">thethe3313.github.io/rugby-manager</span>${web?'':' (pas depuis un fichier)'}.</li><li>Touche le bouton <b>Partager</b> (le carré avec la flèche vers le haut).</li><li>Choisis <b>Sur l’écran d’accueil</b>, puis <b>Ajouter</b>.</li></ol>`}
   <p class="mut">Important : sur iPhone, si tu n’installes pas le jeu, Safari peut effacer la partie après environ une semaine sans l’ouvrir. Installé sur l’écran d’accueil, elle est conservée. Par précaution, utilise de temps en temps <b>Exporter</b> (carte Sauvegarde, juste en dessous) et garde le fichier dans l’app Fichiers ou iCloud Drive.</p></div>`;
+}
+
+// Téléphone : les longues explications sont repliées (on touche le titre pour les lire)
+const foldPhone=(titre,html)=>isPhone()?`<details class="fold"><summary>${titre}</summary>${html}</details>`:html;
+// Mercato sur téléphone : une carte par joueur (note, poste, âge, club, prix, bouton)
+function marketCard(p,c){
+  const r=noteRange(p,c),v=potEst(p),own=false;
+  const pot=potMode()==='hide'?'':' · pot. '+(potMode()==='exact'?'≈'+v:starsTxt(v));
+  const pre=c&&p.ctr<=1&&G.phase==='season'?`<button class="btn sec sm" data-a="neg" data-id="${p.id}" data-mode="pre">Pré-contrat</button>`:'';
+  return `<div class="pc" data-a="player" data-id="${p.id}"><div class="pcn mk ${oc((r[0]+r[1])/2)}">${r[0]===r[1]?r[0]:r[0]+'-'+r[1]}</div><div class="pcb"><div class="pct">${followBtn(p)}${p.name}</div><div class="pcs">${posS(p)} · ${p.age} ans${pot}</div><div class="pcs">${c?c.short+' · '+k(askFee(p,c)):'<span class="ok">Libre</span> · '+k(p.sal)+'/an'}</div></div><div class="pcr"><button class="btn sm" data-a="neg" data-id="${p.id}" data-mode="${c?'buy':'fa'}">${c?'Offre':'Signer'}</button>${pre}</div></div>`;
+}
+// Calendrier sur téléphone : une carte par match (date, adversaire, domicile/extérieur, score en couleur)
+function matchCard(date,tour,h,a,sh,sa,next){
+  const me=G.meId,home=h===me,o=C(home?a:h),done=sh!=null,my=home?sh:sa,op=home?sa:sh;
+  const res=done?(my>op?'V':my<op?'D':'N'):'';
+  const [j,...mois]=fmtD(date).replace(/^\S+ /,'').split(' ');
+  return `<div class="mc ${next?'next':''}" data-a="club" data-id="${o.id}"><div class="mcd"><b>${j}</b><span>${mois.join(' ')}</span></div><div class="pcb"><div class="pct">${o.short}</div><div class="pcs">${home?'🏠 Domicile':'✈️ Extérieur'} · ${tour}</div></div><div class="mcs">${done?`<span class="fm ${res}">${res}</span> <b>${my} - ${op}</b>`:next?'<span class="warn">À venir</span>':'<span class="mut">—</span>'}</div></div>`;
 }
 
 // Effectif sur téléphone : une carte par joueur (note en grand, poste, âge, forme, état)
