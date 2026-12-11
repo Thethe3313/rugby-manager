@@ -3,15 +3,64 @@
 // Tout ce fichier ne concerne que le club du joueur : les clubs de l'ordinateur et le calibrage des matchs ne changent pas.
 
 // ---- Étape 16 : conférences de presse ----
-// Avant un gros match (derby, élimination directe, adversaire du haut de tableau), le journaliste pose une question : trois réponses possibles dans la messagerie.
-const PRESSE_PRE=[
-  ['hum','Rester humble','« Respect total pour l’adversaire, on prépare ça match après match. »','Moral +0,5 %, confiance du président +1.'],
-  ['amb','Afficher de l’ambition','« On est là pour gagner, et on le montrera sur le terrain. »','Moral +1,5 %, mais si tu perds les supporters t’en veulent (−3).'],
-  ['pro','Chambrer l’adversaire','« Ils viennent chez nous ? Qu’ils prennent leur temps pour la douche… »','Ton moral +2 %, celui de l’adversaire aussi +2 % ; supporters +2.']];
-const PRESSE_POST=[
-  ['def','Défendre ses joueurs','« Ils ont tout donné, je ne leur reproche rien. »','Satisfaction du groupe +2.'],
-  ['arb','Critiquer l’arbitrage','« Certaines décisions m’interrogent… »','Supporters +3, confiance du président −2.'],
-  ['ass','Assumer ses responsabilités','« C’est ma responsabilité, nous allons corriger ça. »','Confiance du président +3, supporters −1.']];
+// Avant un gros match (derby, élimination directe, adversaire du haut de tableau) et après, le journaliste pose une question : trois réponses possibles dans la messagerie.
+// La question et les réponses dépendent du scénario : domicile ou extérieur, favori ou outsider, puis score, derby, exploit ou contre-performance.
+// Une réponse = [clé, bouton, phrase, effets expliqués, effets] ; effets : sat (satisfaction du groupe), board (président), fans (supporters).
+function presseOpt(k,label,quote,eff,extra){
+  const s=v=>(v>0?'+':'−')+Math.abs(v),txt=[];
+  if(extra)txt.push(extra);
+  if(eff.sat)txt.push(`satisfaction du groupe ${s(eff.sat)}`);
+  if(eff.board)txt.push(`confiance du président ${s(eff.board)}`);
+  if(eff.fans)txt.push(`supporters ${s(eff.fans)}`);
+  const t=txt.join(', ');
+  return[k,label,`« ${quote} »`,t.charAt(0).toUpperCase()+t.slice(1)+'.',eff];
+}
+// écart de force à partir duquel on parle de favori ou d'outsider
+const presseGap=(m,o)=>clubStr(m)-clubStr(o);
+// Avant le match (les clés hum / amb / pro règlent aussi le moral du match, voir presseMor)
+function pressePre(o,home){
+  const m=ME(),gap=presseGap(m,o),derby=derbyOf(m.id,o.id);
+  const hum=gap>=4?'On est favoris sur le papier, mais le papier ne plaque personne.':gap<=-4?'Ils sont plus forts que nous, on va s’accrocher et saisir nos chances.':'C’est du cinquante-cinquante, on prépare ça sérieusement.';
+  const amb=derby?'Un derby, ça ne se joue pas, ça se gagne.':gap<=-4?'On n’y va pas pour faire de la figuration, on y va pour gagner.':home?'Chez nous, devant notre public, on veut les quatre points.':'On ne fait pas le déplacement pour un bonus défensif.';
+  const pro=home?'Ils viennent chez nous ? Qu’ils profitent du voyage, c’est tout ce qu’ils ramèneront.':'Il paraît que leur stade fait peur. On a surtout vu qu’il y avait de la place dans leur en-but.';
+  return[
+    presseOpt('hum','Rester humble',hum,{board:1},'moral +0,5 %'),
+    presseOpt('amb','Afficher de l’ambition',amb,{},'moral +1,5 %, mais si tu perds les supporters t’en veulent (−3)'),
+    presseOpt('pro','Chambrer l’adversaire',pro,{fans:2},'ton moral +2 %, celui de l’adversaire aussi')];
+}
+// Après le match : la question et les réponses selon le résultat
+function pressePost(o,my,op){
+  const m=ME(),d=my-op,gap=presseGap(m,o),derby=derbyOf(m.id,o.id),sc=`${my}-${op}`;
+  const arb=presseOpt('arb','Critiquer l’arbitrage','Certaines décisions m’interrogent…',{fans:3,board:-2});
+  if(d>0&&gap<=-4)return{q:`${sc}, personne ne vous voyait battre ${o.short} ! Comment expliquez-vous cet exploit ?`,opts:[
+    presseOpt('fel','Saluer les joueurs','Ils y ont cru du début à la fin. Chapeau à eux.',{sat:3}),
+    presseOpt('haut','Voir plus haut','Et pourquoi on s’arrêterait là ?',{fans:4,board:-1}),
+    presseOpt('cal','Garder les pieds sur terre','Un exploit ne fait pas une saison.',{board:2})]};
+  if(d>=15)return{q:`${sc}, quelle démonstration contre ${o.short} ! Votre sentiment ?`,opts:[
+    presseOpt('fel','Féliciter le groupe','Les garçons ont été énormes, je suis fier d’eux.',{sat:3}),
+    presseOpt('sup','Remercier les supporters',derby?'Ce derby, on l’a gagné pour eux.':'Ils nous ont portés, cette victoire est aussi la leur.',{fans:derby?4:3}),
+    presseOpt('exi','En vouloir encore plus','C’est bien, mais on a encore laissé des essais en route.',{board:3,sat:-1})]};
+  if(d>0)return{q:d<=7?`${sc} contre ${o.short}, au bout du suspense ! Vous avez eu peur ?`:`Victoire ${sc} contre ${o.short}. Satisfait ?`,opts:[
+    presseOpt('fel',d<=7?'Saluer leur caractère':'Féliciter le groupe',d<=7?'Ils sont allés la chercher avec les tripes.':'Un match sérieux, les garçons ont fait le travail.',{sat:3}),
+    presseOpt('sup','Remercier les supporters',derby?'Gagner un derby avec ce public, il n’y a rien de mieux.':'Dans les moments difficiles, on les a entendus.',{fans:derby?4:2}),
+    presseOpt('exi','Rester exigeant','On prend les points, mais il y a beaucoup à corriger.',{board:3,sat:-1})]};
+  if(d===0)return{q:`Match nul ${sc} contre ${o.short}. Un point de gagné ou deux de perdus ?`,opts:[
+    presseOpt('pos','Voir le positif','On n’a rien lâché, ce point comptera.',{sat:2}),
+    presseOpt('reg','Regretter l’occasion','On devait gagner ce match, point final.',{board:2,sat:-1}),
+    arb]};
+  if(d>=-7)return{q:`Défaite ${sc} contre ${o.short}, pour quelques points seulement. Qu’est-ce qui a manqué ?`,opts:[
+    presseOpt('def','Défendre ses joueurs','Ils ont tout donné, ça s’est joué à rien.',{sat:3}),
+    arb,
+    presseOpt('ass','Assumer','Mes choix de fin de match ne les ont pas aidés.',{board:3,fans:-1})]};
+  if(d<=-20||gap>=4)return{q:d<=-20?`${sc} contre ${o.short}, c’est une lourde défaite. Que s’est-il passé ?`:`Défaite ${sc} contre ${o.short}, que vous deviez battre. Comment l’expliquez-vous ?`,opts:[
+    presseOpt('exc','S’excuser auprès des supporters','Ils méritaient mieux que ça. Pardon.',{fans:2}),
+    presseOpt('sec','Secouer le vestiaire','Ce n’est pas digne de ce maillot. Il y aura des changements.',{board:3,sat:-3}),
+    presseOpt('ass','Tout prendre sur soi','Le seul responsable, c’est moi. Laissez les joueurs tranquilles.',{sat:2,board:-1})]};
+  return{q:`Défaite ${sc} contre ${o.short}. Votre réaction ?`,opts:[
+    presseOpt('def','Garder confiance','Il y a eu de bonnes choses, ce groupe va réagir.',{sat:2}),
+    presseOpt('sec','Hausser le ton','J’attends beaucoup plus de certains.',{board:2,sat:-2}),
+    presseOpt('ass','Assumer','On s’est trompés dans le plan de jeu, c’est ma responsabilité.',{board:3,fans:-1})]};
+}
 function presseBig(nm){
   const m=ME(),f=nm.f,o=C(f.h===m.id?f.a:f.h);if(!o)return null;
   if(derbyOf(m.id,o.id))return derbyOf(m.id,o.id);
@@ -23,36 +72,37 @@ function presseDay(nx){
   const m=ME();if(!m||G.phase!=='season'||!nx||!nx.f)return;
   if(G.presseLast&&dDiff(G.presseLast,G.date)<6)return;
   const why=presseBig(nx);if(!why)return;
-  const o=C(nx.f.h===m.id?nx.f.a:nx.f.h);
+  const home=nx.f.h===m.id,o=C(home?nx.f.a:nx.f.h);
   G.presseLast=G.date;G.presse={opp:o.id,big:why,k:null};
-  mail('Presse',`🎤 Conférence de presse avant ${o.short}`,`Demain : <b>${why}</b> contre ${o.name}. Les journalistes t’attendent : « Coach, comment abordez-vous ce match ? » Choisis ta réponse.`,{ch:{type:'pre',opts:PRESSE_PRE},imp:true});
+  mail('Presse',`🎤 Conférence de presse avant ${o.short}`,`Demain : <b>${why}</b> ${home?'contre':'chez'} ${o.name}. Les journalistes t’attendent : « Coach, comment abordez-vous ce match ? » Choisis ta réponse.`,{ch:{type:'pre',opts:pressePre(o,home)},imp:true});
 }
+// Effets des réponses des messages créés avant l'adaptation au scénario (anciennes sauvegardes)
+const PRESSE_OLD={hum:{board:1},amb:{},pro:{fans:2},def:{sat:2},arb:{fans:3,board:-2},ass:{board:3,fans:-1}};
 // Réponse du joueur à une question (avant ou après le match)
 function presseAnswer(id,k){
   const x=(G.mail||[]).find(y=>y.id===id);if(!x||!x.ch||x.ans)return;
   const o=x.ch.opts.find(a=>a[0]===k);if(!o)return;
-  x.ans=k;const C_=G.coach;
-  if(x.ch.type==='pre'){if(G.presse)G.presse.k=k;if(k==='hum'&&C_)C_.board=clamp(C_.board+1,0,100);if(k==='pro'&&C_)C_.fans=clamp(C_.fans+2,0,100)}
-  else{
-    if(k==='def')for(const p of ME().squad)p.sat=clamp((p.sat==null?60:p.sat)+2,0,100);
-    if(k==='arb'&&C_){C_.fans=clamp(C_.fans+3,0,100);C_.board=clamp(C_.board-2,0,100)}
-    if(k==='ass'&&C_){C_.board=clamp(C_.board+3,0,100);C_.fans=clamp(C_.fans-1,0,100)}
-    addNews(`🎤 Le coach de ${ME().short} : ${o[2]}`);
-  }
+  x.ans=k;
+  const C_=G.coach,e=o[4]||PRESSE_OLD[k]||{};
+  if(e.sat)for(const p of ME().squad)p.sat=clamp((p.sat==null?60:p.sat)+e.sat,0,100);
+  if(C_){if(e.board)C_.board=clamp(C_.board+e.board,0,100);if(e.fans)C_.fans=clamp(C_.fans+e.fans,0,100)}
+  if(x.ch.type==='pre'){if(G.presse)G.presse.k=k}
+  else addNews(`🎤 Le coach de ${ME().short} : ${o[2]}`);
 }
 // Moral du match (appelé par newMatch pour le club du joueur) : renvoie le multiplicateur pour toi et pour l'adversaire
 function presseMor(oppId){
   const P=G.presse;if(!P||P.opp!==oppId||!P.k)return[1,1];
   return{hum:[1.005,1],amb:[1.015,1],pro:[1.02,1.02]}[P.k]||[1,1];
 }
-// Après le match : sanction éventuelle de l'ambition, puis question d'après-match
+// Après le match : sanction éventuelle de l'ambition, puis question d'après-match adaptée au résultat
 function presseAfter(r){
   const m=ME(),P=G.presse;if(!P)return;
   const home=r.h===m.id,o=C(home?r.a:r.h);if(!o||o.id!==P.opp)return;
   const my=home?r.sh:r.sa,op=home?r.sa:r.sh,C_=G.coach;
   if(P.k==='amb'&&my<op&&C_)C_.fans=clamp(C_.fans-3,0,100);
   delete G.presse;
-  mail('Presse',`🎤 Conférence de presse d’après-match : ${o.short}`,`${my>op?'Victoire':my===op?'Match nul':'Défaite'} ${my}-${op}. « Coach, votre réaction à chaud ? » Choisis ta réponse.`,{ch:{type:'post',opts:PRESSE_POST}});
+  const Q=pressePost(o,my,op);
+  mail('Presse',`🎤 Conférence de presse d’après-match : ${o.short}`,`« ${Q.q} » Choisis ta réponse.`,{ch:{type:'post',opts:Q.opts}});
 }
 
 // ---- Étape 17 : le journal de la journée (« L’Ovalie Quotidienne », journal inventé) ----
