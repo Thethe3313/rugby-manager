@@ -137,7 +137,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 60,
+  "rt": 68,
   "tags": [
    "scrum"
   ],
@@ -688,7 +688,7 @@
   "nat": "Scotland",
   "caps": 10,
   "recent": false,
-  "rt": 74,
+  "rt": 72,
   "ev": "23-24 EDI 19 st, SCO 8 caps; 24-25 EDI 4 st (bench); 25-26 EDI/NEW loan 8 apps",
   "tags": [
    "kicker",
@@ -701,8 +701,8 @@
   "weak": [
    "tac"
   ],
-  "unsure": true
- },
+  "unsure": false
+ ,"verif":"Décembre 2026 : saison 2025-26 entre Édimbourg et Newcastle, sans place assurée"},
  {
   "n": "Sacha Elissalde",
   "pos": "OUV",

@@ -990,7 +990,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 74,
+  "rt": 76,
   "ev": "23-24 Brive PD2 27 st/12 tries; 24-25 PD2 26 st/10 tries; 25-26 TLN 31 apps/24 st, 10 tries",
   "tags": [
    "pace",
@@ -1003,7 +1003,7 @@
   ],
   "weak": [],
   "unsure": false
- },
+ ,"verif":"Décembre 2026 : XV de France, tournée de juillet 2026"},
  {
   "n": "Marius Domon",
   "pos": "ARR",

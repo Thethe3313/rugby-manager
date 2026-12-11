@@ -853,7 +853,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 66,
+  "rt": 69,
   "ev": "23-24 Prov 19/15, 4 tries; 24-25 18/13, 4; 25-26 20/18, 8 incl barrage; 26-27 3 st",
   "tags": [
    "pace"
@@ -866,7 +866,7 @@
    "pui"
   ],
   "unsure": false
- },
+ ,"verif":"Décembre 2026 : 12 essais en 2025-26 et 10 en 2024-25 en Pro D2 (LNR)"},
  {
   "n": "Paul Cellio-Zwiler",
   "pos": "AIL",

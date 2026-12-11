@@ -422,7 +422,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 71,
+  "rt": 73,
   "ev": "23-24 Oyonnax 15 st; 24-25 Pau 23 apps/17 st; 25-26 Pau 25 apps/17 st; 26-27 3 st",
   "tags": [
    "workrate",
@@ -437,7 +437,7 @@
    "vit"
   ],
   "unsure": false
- },
+ ,"verif":"Décembre 2026 : appelé au XV de France en novembre 2026"},
  {
   "n": "Beka Gorgadze",
   "pos": "3L",
@@ -674,7 +674,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 71,
+  "rt": 74,
   "ev": "23-24 Pau 6 st; 24-25 Pau 11 st, 85 pts; 25-26 Pau 24 apps/17 st, 162 pts; 26-27 23 pts",
   "tags": [
    "playmaker",
@@ -688,7 +688,7 @@
    "pui"
   ],
   "unsure": false
- },
+ ,"verif":"Décembre 2026 : appelé au XV de France en novembre 2026"},
  {
   "n": "Clément Mondinat",
   "pos": "OUV",

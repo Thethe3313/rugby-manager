@@ -70,7 +70,24 @@ const NOTEFIX=[
   ['Jioji Koroinawai',55,61,'2026-12-11'],
   ['Yanis Brillant',53,59,'2026-12-11'],
   ['Enoal Joguet',48,55,'2026-12-11'],
-  ['Pablo Barbaste',57,59,'2026-12-11']
+  ['Pablo Barbaste',57,59,'2026-12-11'],
+  // internationaux 2026 et meilleurs marqueurs
+  ['Florian Verhaeghe',79,86,'2026-12-11b'],
+  ['Matthieu Jalibert',87,90,'2026-12-11b'],
+  ['Théo Forner',68,75,'2026-12-11b'],
+  ['Guillaume Cramont',66,72,'2026-12-11b'],
+  ['Karl Sorin',60,68,'2026-12-11b'],
+  ['Tani Vili',66,71,'2026-12-11b'],
+  ['Axel Desperes',71,74,'2026-12-11b'],
+  ['Loïc Crédoz',71,73,'2026-12-11b'],
+  ['Mathis Ferté',74,76,'2026-12-11b'],
+  ['Louis Morland',63,68,'2026-12-11b'],
+  ['Léo Drouet',66,69,'2026-12-11b'],
+  ['Enzo Benmegal',65,68,'2026-12-11b'],
+  ['Clément Martinez',66,68,'2026-12-11b'],
+  ['Maxime Espeut',68,70,'2026-12-11b'],
+  ['Ben Healy',74,72,'2026-12-11b'],
+  ['Brian Alainu\'uese',75,73,'2026-12-11b']
 ];
 
 // ==== BLEUETS 2025-26 (France U20) ====

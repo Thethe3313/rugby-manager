@@ -215,7 +215,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 66,
+  "rt": 68,
   "ev": "24-25 PD2 15 apps, 3 tr; 25-26 PD2 24 apps, 16 tr; 26-27 Nice 5 apps/2 st, 4 tr",
   "tags": [
    "finisher"
@@ -228,7 +228,7 @@
    "tou"
   ],
   "unsure": false
- },
+ ,"verif":"Décembre 2026 : 16 essais en Pro D2 en 2025-26 (LNR)"},
  {
   "n": "Léo Chauvin",
   "pos": "TAL",

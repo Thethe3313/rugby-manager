@@ -781,7 +781,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 68,
+  "rt": 70,
   "ev": "23-24 Béziers PD2 16/12; 24-25 MTB 19/13; 25-26 T14 20/17, 3 tries; 26-27 4/2",
   "tags": [
    "defender"
@@ -792,7 +792,7 @@
   ],
   "weak": [],
   "unsure": false
- },
+ ,"verif":"Décembre 2026 : 1 572 minutes en Top 14 en 2025-26 (LNR)"},
  {
   "n": "JT Jackson",
   "pos": "CEN",

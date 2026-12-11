@@ -142,7 +142,7 @@ Règle pour chaque étape : aperçu avant / après (ordinateur et téléphone) �
 - [ ] **21. Défis** : scénarios (« sauver Perpignan », « de Régionale au Top 14 », « que des JIFF ») avec succès à débloquer.
 
 ### Partie 3 : en fond, tout au long
-- [ ] **22. Notes** : revérifier les autres espoirs (centres de formation réputés d'abord), puis les pros à la note incertaine qui jouent souvent. *(première passe faite en décembre 2026 avec le temps de jeu officiel de la LNR : 238 pros incertains et 51 espoirs ayant joué en pro vérifiés, 65 notes relevées. Restent les joueurs qui n’ont presque pas joué en Top 14 ou Pro D2.)*
+- [x] **22. Notes** : revérifiées en décembre 2026. Temps de jeu officiel LNR pour 1 240 pros et les espoirs ayant joué en pro (65 notes relevées), puis listes du XV de France 2026, XV mondial de l’année et meilleurs marqueurs (16 notes corrigées). Les espoirs sans match pro gardent leur estimation ; à corriger au cas par cas.
 - [x] **23. Application** (version gratuite) : jeu installable sur iPhone (Safari → Partager → « Sur l’écran d’accueil »), carte d’aide dans les Réglages, stockage persistant. Pas faits car payants : appli sur les magasins Apple et Google, comptes et sauvegardes en ligne.
 - [x] **Affichage téléphone** : en-tête sur une ligne, accueil recentré, effectif en cartes, boutons plus grands.
 - [x] **Conférences de presse adaptées** au scénario (score, favori ou outsider, derby, domicile ou extérieur).

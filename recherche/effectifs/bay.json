@@ -607,7 +607,7 @@
   "nat": "Samoa",
   "caps": 8,
   "recent": false,
-  "rt": 75,
+  "rt": 73,
   "ev": "Toulon: 23-24 + RWC 2023 SAM; 24-25 27 m 4 tr; 25-26 26 m 7 tr (T14+ECC); Bay 26-27",
   "tags": [
    "lineout",
@@ -621,8 +621,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
- },
+  "unsure": false
+ ,"verif":"Décembre 2026 : rôle de rotation à Toulon en 2025-26 (6 titularisations en 14 matchs), 32 ans"},
  {
   "n": "Killian Géraci",
   "pos": "2L",
@@ -764,7 +764,7 @@
   "nat": "France",
   "caps": 0,
   "recent": true,
-  "rt": 66,
+  "rt": 72,
   "ev": "Toulouse hooker (rotation), FRA squad Nov 2025 uncapped; loan to Bay 26-27",
   "tags": [
    "lineout"
