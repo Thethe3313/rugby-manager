@@ -152,7 +152,8 @@
   "weak": [
    "end"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 217 min Pro D2 ; 25-26 : 358 min Pro D2 ; 24-25 : 401 min Top 14 ; 23-24 : 172 min Top 14"
  },
  {
   "n": "Eliott Yemsi",
@@ -327,7 +328,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 37 min Top 14 ; 25-26 : 811 min Pro D2 ; 24-25 : 23 min Top 14"
  },
  {
   "n": "Renger van Eerten",
@@ -535,7 +537,8 @@
   "weak": [
    "pla"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 38 min Pro D2, 1 essai ; 25-26 : 562 min Pro D2, 5 essais ; 24-25 : 444 min Pro D2, 1 essai ; 23-24 : 1077 min Pro D2, 3 essais"
  },
  {
   "n": "Arthur Coville",
@@ -753,7 +756,8 @@
   "weak": [
    "pla"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 522 min Pro D2, 2 essais ; 25-26 : 548 min Pro D2, 1 essai"
  },
  {
   "n": "Baptiste Lenoir",
@@ -772,7 +776,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 526 min Pro D2, 4 essais ; 25-26 : 342 min Pro D2"
  },
  {
   "n": "Sione Tui",
@@ -880,7 +885,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 537 min Pro D2, 2 essais ; 25-26 : 657 min Pro D2, 2 essais ; 24-25 : 260 min Pro D2, 1 essai"
  },
  {
   "n": "Manuel Vareiro",

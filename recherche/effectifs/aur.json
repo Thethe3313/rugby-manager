@@ -41,7 +41,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 406 min Pro D2, 1 essai ; 25-26 : 437 min Pro D2 ; 24-25 : 1028 min Pro D2 ; 23-24 : 1110 min Pro D2"
  },
  {
   "n": "Mirian Burduli",
@@ -80,7 +81,8 @@
   "weak": [
    "end"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 61 min Pro D2 ; 25-26 : 436 min Pro D2 ; 24-25 : 361 min Pro D2 ; 23-24 : 315 min Pro D2"
  },
  {
   "n": "Lasha Tabidze",
@@ -256,7 +258,8 @@
    "pui",
    "sfr"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 675 min Pro D2 ; 25-26 : 728 min Pro D2 ; 24-25 : 133 min Pro D2"
  },
  {
   "n": "Stephan Le Roux",
@@ -411,7 +414,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 460 min Pro D2, 2 essais"
  },
  {
   "n": "Hugo Huurman",
@@ -453,7 +457,8 @@
    "pla",
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 300 min Pro D2, 1 essai ; 25-26 : 31 min Top 14, 1 essai ; 24-25 : 12 min Top 14"
  },
  {
   "n": "Aleksandre Burduli",
@@ -535,7 +540,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 25-26 : 1273 min Pro D2, 3 essais ; 24-25 : 1534 min Pro D2 ; 23-24 : 1442 min Pro D2, 2 essais"
  },
  {
   "n": "Kléo Labarbe",
@@ -697,7 +703,8 @@
   "tags": [],
   "str": [],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 508 min Pro D2, 4 essais"
  },
  {
   "n": "François Vergnaud",
@@ -762,7 +769,8 @@
    "vit",
    "pie"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 257 min Pro D2, 2 essais ; 25-26 : 974 min Pro D2, 4 essais ; 24-25 : 952 min Pro D2 ; 23-24 : 912 min Pro D2"
  },
  {
   "n": "Karsen Talalua",
@@ -777,7 +785,8 @@
   "tags": [],
   "str": [],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 66 min Pro D2 ; 25-26 : 755 min Pro D2, 1 essai ; 24-25 : 907 min Pro D2, 1 essai"
  },
  {
   "n": "Ben O'Donnell",
@@ -858,7 +867,8 @@
   "tags": [],
   "str": [],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 595 min Pro D2, 3 essais ; 25-26 : 874 min Pro D2, 2 essais ; 24-25 : 1077 min Pro D2, 4 essais ; 23-24 : 1857 min Pro D2, 1 essai"
  },
  {
   "n": "Simeli Yabaki",

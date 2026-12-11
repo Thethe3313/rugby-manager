@@ -165,7 +165,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 133 min Top 14 ; 25-26 : 43 min Top 14 ; 24-25 : 12 min Top 14"
  },
  {
   "n": "Mathis Ibo",
@@ -175,7 +176,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 57,
+  "rt": 60,
   "ev": "24-25 FRA U20 6N; 25-26 4 Challenge Cup st 1 try, 1 Top14; 26-27 2 Top14 st",
   "tags": [
    "pace"
@@ -186,7 +187,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 184 min Top 14, 1 essai ; 25-26 : 251 min Top 14"
  },
  {
   "n": "Julien Delbouis",
@@ -457,7 +459,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 59,
+  "rt": 62,
   "ev": "24-25 FRA U20, 11 Top14 apps (1 st); 25-26 12 apps 2 st 2 tries",
   "tags": [
    "handler",
@@ -470,7 +472,8 @@
   "weak": [
    "pie"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 350 min Top 14, 1 essai ; 25-26 : 454 min Top 14, 3 essais ; 24-25 : 198 min Top 14, 1 essai"
  },
  {
   "n": "Romain Briatte",
@@ -515,7 +518,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 397 min Top 14, 1 essai ; 25-26 : 427 min Top 14 ; 24-25 : 632 min Top 14 ; 23-24 : 424 min Top 14"
  },
  {
   "n": "Tanginoa Halaifonua",
@@ -584,7 +588,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 255 min Top 14 ; 24-25 : 363 min Top 14 ; 23-24 : 1120 min Top 14, 1 essai"
  },
  {
   "n": "Sekou Macalou",
@@ -768,7 +773,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 12 min Top 14 ; 25-26 : 271 min Pro D2, 2 essais ; 24-25 : 378 min Pro D2, 2 essais ; 23-24 : 35 min Top 14"
  },
  {
   "n": "Setareki Turagacoke",
@@ -790,7 +796,8 @@
   "weak": [
    "pla"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 39 min Top 14 ; 25-26 : 49 min Top 14 ; 24-25 : 148 min Top 14"
  },
  {
   "n": "Alvaro Garcia",
@@ -903,7 +910,8 @@
   "weak": [
    "end"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 341 min Top 14 ; 25-26 : 373 min Top 14, 1 essai ; 24-25 : 457 min Top 14, 2 essais ; 23-24 : 870 min Top 14, 2 essais"
  },
  {
   "n": "Moses Alo-Emile",
@@ -1059,6 +1067,7 @@
   "weak": [
    "end"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 50 min Top 14 ; 25-26 : 534 min Top 14 ; 24-25 : 332 min Top 14, 2 essais ; 23-24 : 411 min Top 14, 1 essai"
  }
 ]

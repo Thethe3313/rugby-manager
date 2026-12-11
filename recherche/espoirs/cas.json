@@ -17,9 +17,10 @@
   "by": 2006,
   "nat": "Georgia",
   "u20": true,
-  "rt": 54,
-  "pot": 72,
-  "unsure": false
+  "rt": 59,
+  "pot": 75,
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 278 min Top 14"
  },
  {
   "n": "Kingbenjamin Swerling-Fina'ipepe",
@@ -149,9 +150,10 @@
   "by": 2006,
   "nat": "France",
   "u20": false,
-  "rt": 52,
-  "pot": 65,
-  "unsure": true
+  "rt": 59,
+  "pot": 69,
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 251 min Pro D2"
  },
  {
   "n": "Timéo Gillouin Lemaire",

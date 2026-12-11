@@ -20,7 +20,8 @@
    "end",
    "pas"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 75 min Top 14 ; 25-26 : 597 min Top 14 ; 24-25 : 631 min Top 14, 1 essai ; 23-24 : 440 min Top 14"
  },
  {
   "n": "Lekso Kaulashvili",
@@ -102,7 +103,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 57,
+  "rt": 60,
   "tags": [
    "scrum"
   ],
@@ -112,7 +113,8 @@
   "weak": [
    "end"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 320 min Top 14, 2 essais ; 25-26 : 265 min Top 14 ; 24-25 : 244 min Top 14 ; 23-24 : 225 min Top 14"
  },
  {
   "n": "Rémi Sénéca",
@@ -133,7 +135,8 @@
    "vit",
    "end"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 25-26 : 358 min Top 14, 1 essai ; 24-25 : 431 min Top 14 ; 23-24 : 470 min Top 14"
  },
  {
   "n": "Siate Tokolahi",
@@ -156,7 +159,8 @@
    "end",
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 163 min Top 14, 1 essai ; 25-26 : 433 min Top 14 ; 24-25 : 336 min Top 14 ; 23-24 : 945 min Top 14, 1 essai"
  },
  {
   "n": "Jon Zabala-Arrieta",
@@ -249,7 +253,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 85 min Top 14 ; 25-26 : 657 min Top 14, 5 essais ; 24-25 : 337 min Top 14, 2 essais ; 23-24 : 1107 min Top 14, 1 essai"
  },
  {
   "n": "Hugo Auradou",
@@ -384,7 +389,8 @@
    "tou"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 134 min Top 14 ; 25-26 : 379 min Top 14 ; 24-25 : 1000 min Top 14, 3 essais ; 23-24 : 1192 min Top 14"
  },
  {
   "n": "Rémi Couty",
@@ -657,7 +663,8 @@
   "weak": [
    "pie"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 208 min Top 14, 1 essai ; 25-26 : 372 min Top 14 ; 24-25 : 28 min Top 14, 1 essai ; 23-24 : 6 min Top 14"
  },
  {
   "n": "Axel Desperes",
@@ -700,7 +707,8 @@
   "weak": [
    "tac"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 162 min Top 14 ; 25-26 : 446 min Top 14, 2 essais ; 24-25 : 63 min Top 14, 1 essai ; 23-24 : 16 min Top 14"
  },
  {
   "n": "Joe Simmonds",
@@ -859,7 +867,8 @@
    "mai"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 327 min Top 14, 4 essais ; 25-26 : 85 min Top 14, 1 essai ; 24-25 : 647 min Top 14, 1 essai ; 23-24 : 396 min Top 14, 1 essai"
  },
  {
   "n": "Jack Maddocks",
@@ -973,6 +982,7 @@
    "vit"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 86 min Top 14, 1 essai ; 25-26 : 261 min Pro D2, 4 essais"
  }
 ]

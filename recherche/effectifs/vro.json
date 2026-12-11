@@ -66,7 +66,7 @@
   "nat": "Georgia",
   "caps": 0,
   "recent": false,
-  "rt": 52,
+  "rt": 57,
   "ev": "25-26 Clermont 3 cameos (1 T14, 2 ECC); 26-27 VRDR 1 app",
   "tags": [],
   "str": [
@@ -76,7 +76,8 @@
    "end",
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 210 min Pro D2 ; 25-26 : 187 min Top 14, 1 essai"
  },
  {
   "n": "Vincent Vial",
@@ -202,7 +203,8 @@
   "weak": [
    "tou"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 297 min Pro D2, 3 essais ; 25-26 : 79 min Pro D2 ; 24-25 : 529 min Pro D2, 3 essais ; 23-24 : 941 min Pro D2, 7 essais"
  },
  {
   "n": "Ryan McCauley",
@@ -280,7 +282,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 59,
+  "rt": 62,
   "ev": "Toulouse academy, FRA U20 2024; 26-27 VRDR 3/1",
   "tags": [],
   "str": [
@@ -289,7 +291,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 565 min Pro D2"
  },
  {
   "n": "Marco Tauleigne",
@@ -545,7 +548,8 @@
    "pla",
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 248 min Pro D2 ; 25-26 : 268 min Pro D2 ; 24-25 : 13 min Pro D2 ; 23-24 : 38 min Top 14"
  },
  {
   "n": "Lucas Méret",
@@ -690,7 +694,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 24-25 : 1217 min Pro D2, 6 essais ; 23-24 : 1003 min Pro D2, 1 essai"
  },
  {
   "n": "Osea Waqaninavatu",
@@ -757,7 +762,8 @@
   "weak": [
    "tac"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 344 min Pro D2 ; 25-26 : 495 min Pro D2, 1 essai"
  },
  {
   "n": "Paul Marsan",

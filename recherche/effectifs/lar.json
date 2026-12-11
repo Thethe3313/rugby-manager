@@ -40,7 +40,8 @@
    "end",
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 38 min Top 14 ; 25-26 : 278 min Top 14"
  },
  {
   "n": "Nathan Fraissenon",
@@ -60,7 +61,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 76 min Top 14 ; 25-26 : 844 min Pro D2, 2 essais ; 24-25 : 773 min Pro D2, 1 essai ; 23-24 : 547 min Pro D2, 2 essais"
  },
  {
   "n": "Alexandre Kaddouri",
@@ -135,7 +137,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 57,
+  "rt": 60,
   "tags": [
    "scrum"
   ],
@@ -145,7 +147,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 226 min Top 14, 1 essai ; 25-26 : 391 min Top 14 ; 24-25 : 509 min Pro D2 ; 23-24 : 45 min Top 14"
  },
  {
   "n": "Pierre Bourgarit",
@@ -277,7 +280,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 372 min Top 14 ; 25-26 : 1183 min Pro D2, 1 essai"
  },
  {
   "n": "Thomas Lavault",
@@ -373,7 +377,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 401 min Top 14, 3 essais ; 25-26 : 107 min Top 14"
  },
  {
   "n": "Gregory Alldritt",
@@ -466,7 +471,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 22 min Pro D2 ; 25-26 : 337 min Top 14, 1 essai"
  },
  {
   "n": "Matthias Haddad",
@@ -556,7 +562,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 563 min Top 14, 2 essais ; 24-25 : 42 min Top 14 ; 23-24 : 26 min Top 14"
  },
  {
   "n": "Sam Tuifua",
@@ -704,7 +711,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 60,
+  "rt": 63,
   "tags": [
    "kicker",
    "playmaker"
@@ -715,7 +722,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 367 min Top 14"
  },
  {
   "n": "Jonathan Danty",
@@ -897,7 +905,8 @@
   "weak": [
    "tac"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 25-26 : 244 min Top 14, 1 essai ; 24-25 : 796 min Top 14, 3 essais ; 23-24 : 129 min Top 14"
  },
  {
   "n": "Dillyn Leyds",
@@ -993,7 +1002,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 306 min Pro D2, 1 essai ; 25-26 : 393 min Top 14 ; 24-25 : 1584 min Pro D2, 6 essais ; 23-24 : 201 min Pro D2"
  },
  {
   "n": "Christophe Loustalot",

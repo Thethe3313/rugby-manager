@@ -97,7 +97,8 @@
   "weak": [
    "end"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 390 min Pro D2"
  },
  {
   "n": "Hugo Pirlet",
@@ -176,7 +177,8 @@
    "pui"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 303 min Pro D2"
  },
  {
   "n": "Luka Begic",
@@ -259,7 +261,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 24-25 : 1200 min Pro D2, 8 essais ; 23-24 : 295 min Top 14, 3 essais"
  },
  {
   "n": "Millian Ouldji",
@@ -380,7 +383,8 @@
    "pui"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 345 min Pro D2, 1 essai ; 25-26 : 41 min Top 14"
  },
  {
   "n": "Ellande Sanderson",
@@ -936,7 +940,8 @@
   "tags": [],
   "str": [],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 61 min Pro D2 ; 25-26 : 110 min Pro D2, 1 essai ; 24-25 : 348 min Pro D2, 1 essai ; 23-24 : 1132 min Pro D2, 4 essais"
  },
  {
   "n": "Andoni Etchegaray",

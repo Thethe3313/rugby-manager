@@ -45,7 +45,8 @@
   "weak": [
    "end"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 25-26 : 823 min Top 14, 4 essais ; 24-25 : 1163 min Top 14, 4 essais ; 23-24 : 994 min Top 14, 2 essais"
  },
  {
   "n": "Kyle Sinckler",
@@ -150,7 +151,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 55,
+  "rt": 60,
   "tags": [
    "scrum"
   ],
@@ -158,7 +159,8 @@
    "mel"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 510 min Top 14, 1 essai ; 25-26 : 537 min Top 14, 1 essai"
  },
  {
   "n": "Gianmarco Lucchesi",
@@ -223,7 +225,8 @@
    "tou"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 399 min Top 14, 3 essais ; 25-26 : 680 min Top 14, 2 essais ; 24-25 : 97 min Top 14 ; 23-24 : 15 min Top 14"
  },
  {
   "n": "David Ribbans",
@@ -312,7 +315,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 13 min Top 14 ; 25-26 : 184 min Top 14 ; 24-25 : 918 min Top 14 ; 23-24 : 933 min Top 14"
  },
  {
   "n": "Corentin Mézou",
@@ -331,7 +335,8 @@
    "eng"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 198 min Top 14 ; 25-26 : 587 min Top 14 ; 24-25 : 324 min Top 14"
  },
  {
   "n": "Judicaël Cancoriet",
@@ -449,7 +454,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 190 min Top 14, 1 essai ; 25-26 : 390 min Top 14, 4 essais"
  },
  {
   "n": "Patrick Tuifua",
@@ -618,7 +624,8 @@
    "vit"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 106 min Top 14 ; 25-26 : 367 min Top 14 ; 24-25 : 375 min Top 14, 2 essais ; 23-24 : 603 min Top 14"
  },
  {
   "n": "Tomas Albornoz",
@@ -663,7 +670,8 @@
    "but"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 347 min Top 14, 1 essai ; 25-26 : 609 min Top 14 ; 24-25 : 413 min Top 14 ; 23-24 : 984 min Top 14, 1 essai"
  },
  {
   "n": "Luka Keletaona",
@@ -681,7 +689,8 @@
    "pie"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 124 min Top 14 ; 25-26 : 231 min Pro D2 ; 24-25 : 26 min Pro D2"
  },
  {
   "n": "Juan Ignacio Brex",
@@ -777,7 +786,8 @@
    "pla"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 193 min Top 14 ; 25-26 : 506 min Top 14, 1 essai ; 24-25 : 540 min Top 14"
  },
  {
   "n": "Jérémy Sinzelle",
@@ -820,7 +830,8 @@
    "tac"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 643 min Top 14, 3 essais ; 25-26 : 717 min Top 14, 3 essais ; 24-25 : 165 min Top 14"
  },
  {
   "n": "Mathieu Smaïli",
@@ -838,7 +849,8 @@
    "pui"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 137 min Top 14 ; 25-26 : 800 min Top 14, 4 essais ; 24-25 : 232 min Top 14, 1 essai ; 23-24 : 625 min Top 14, 2 essais"
  },
  {
   "n": "Gabin Villière",
@@ -909,7 +921,8 @@
   "weak": [
    "pie"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 233 min Top 14 ; 25-26 : 998 min Top 14, 4 essais ; 24-25 : 1158 min Top 14, 5 essais ; 23-24 : 1569 min Top 14, 6 essais"
  },
  {
   "n": "Apete Narogo",
@@ -939,7 +952,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 60,
+  "rt": 62,
   "tags": [
    "pace",
    "finisher"
@@ -948,7 +961,8 @@
    "vit"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 400 min Top 14, 5 essais ; 25-26 : 287 min Top 14, 1 essai ; 24-25 : 361 min Top 14, 1 essai ; 23-24 : 165 min Top 14"
  },
  {
   "n": "Matéo Gracieux",

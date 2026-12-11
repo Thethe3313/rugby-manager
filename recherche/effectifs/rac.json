@@ -45,7 +45,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 83 min Top 14 ; 25-26 : 1272 min Top 14, 2 essais ; 24-25 : 1190 min Top 14, 2 essais ; 23-24 : 505 min Top 14"
  },
  {
   "n": "Gia Kharaishvili",
@@ -134,8 +135,9 @@
    "tou"
   ],
   "weak": [],
-  "unsure": true,
-  "ev": "23-24 to 25-26 Brive ProD2 rotation (13/19/23 apps, 7-9 st); 26-27 Racing 2 Top14"
+  "unsure": false,
+  "ev": "23-24 to 25-26 Brive ProD2 rotation (13/19/23 apps, 7-9 st); 26-27 Racing 2 Top14",
+  "verif": "LNR, décembre 2026 : 26-27 : 196 min Top 14 ; 25-26 : 1155 min Pro D2, 9 essais ; 24-25 : 769 min Pro D2, 3 essais ; 23-24 : 488 min Pro D2, 2 essais"
  },
  {
   "n": "Diego Escobar",
@@ -366,7 +368,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 48 min Top 14 ; 25-26 : 286 min Top 14 ; 24-25 : 45 min Top 14"
  },
  {
   "n": "Ibrahim Diallo",
@@ -424,7 +427,7 @@
   "nat": "Zimbabwe",
   "caps": 0,
   "recent": false,
-  "rt": 57,
+  "rt": 62,
   "tags": [
    "workrate"
   ],
@@ -434,7 +437,8 @@
   "weak": [
    "sfr"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 432 min Top 14 ; 25-26 : 840 min Top 14, 2 essais ; 24-25 : 196 min Top 14, 1 essai"
  },
  {
   "n": "Nicolas Martins",

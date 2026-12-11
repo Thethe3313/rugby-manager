@@ -94,7 +94,8 @@
 "weak": [
 "end"
 ],
-"unsure": true
+"unsure": false,
+"verif": "LNR, décembre 2026 : 26-27 : 27 min Pro D2 ; 25-26 : 265 min Pro D2, 2 essais ; 24-25 : 50 min Pro D2"
 },
 {
 "n": "Francisco Coria Marchetti",
@@ -258,7 +259,8 @@
 "tou",
 "sfr"
 ],
-"unsure": true
+"unsure": false,
+"verif": "LNR, décembre 2026 : 26-27 : 62 min Pro D2 ; 25-26 : 8 min Pro D2 ; 24-25 : 41 min Pro D2"
 },
 {
 "n": "Irné Herbst",
@@ -343,7 +345,8 @@
 "weak": [
 "pui"
 ],
-"unsure": true
+"unsure": false,
+"verif": "LNR, décembre 2026 : 26-27 : 108 min Pro D2 ; 25-26 : 308 min Pro D2 ; 23-24 : 36 min Pro D2"
 },
 {
 "n": "Régis Omby",
@@ -551,7 +554,8 @@
 "weak": [
 "pui"
 ],
-"unsure": true
+"unsure": false,
+"verif": "LNR, décembre 2026 : 25-26 : 51 min Pro D2 ; 24-25 : 86 min Pro D2, 1 essai"
 },
 {
 "n": "John Cooney",
@@ -666,7 +670,7 @@
 "nat": "France",
 "caps": 0,
 "recent": false,
-"rt": 57,
+"rt": 60,
 "tags": [],
 "str": [
 "pas"
@@ -674,7 +678,8 @@
 "weak": [
 "tac"
 ],
-"unsure": true
+"unsure": false,
+"verif": "LNR, décembre 2026 : 26-27 : 752 min Pro D2, 1 essai"
 },
 {
 "n": "Stuart Olding",
@@ -765,7 +770,7 @@
 "nat": "France",
 "caps": 0,
 "recent": false,
-"rt": 57,
+"rt": 59,
 "tags": [],
 "str": [
 "pui"
@@ -773,7 +778,8 @@
 "weak": [
 "dec"
 ],
-"unsure": true
+"unsure": false,
+"verif": "LNR, décembre 2026 : 26-27 : 167 min Pro D2 ; 25-26 : 877 min Pro D2, 1 essai ; 24-25 : 1581 min Pro D2, 1 essai ; 23-24 : 495 min Pro D2, 2 essais"
 },
 {
 "n": "Victor Rayeur",
@@ -890,7 +896,8 @@
 "weak": [
 "pui"
 ],
-"unsure": true
+"unsure": false,
+"verif": "LNR, décembre 2026 : 26-27 : 410 min Pro D2, 2 essais ; 25-26 : 99 min Pro D2 ; 24-25 : 72 min Pro D2"
 },
 {
 "n": "Aymeric Luc",

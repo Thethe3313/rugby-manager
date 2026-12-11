@@ -78,7 +78,8 @@
   "weak": [
    "end"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 36 min Pro D2 ; 25-26 : 294 min Pro D2 ; 24-25 : 70 min Pro D2 ; 23-24 : 9 min Pro D2"
  },
  {
   "n": "Giorgi Pertaia",
@@ -167,7 +168,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 24-25 : 1149 min Pro D2, 1 essai ; 23-24 : 1198 min Top 14, 1 essai"
  },
  {
   "n": "Bastien Soury",
@@ -700,7 +702,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 55 min Pro D2 ; 25-26 : 511 min Pro D2"
  },
  {
   "n": "Julien Hériteau",
@@ -814,7 +817,8 @@
   "weak": [
    "pie"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 82 min Pro D2 ; 25-26 : 85 min Pro D2, 1 essai ; 24-25 : 1338 min Pro D2, 14 essais"
  },
  {
   "n": "Corentin Peccaud",
@@ -964,7 +968,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 712 min Pro D2, 1 essai ; 25-26 : 82 min Top 14 ; 24-25 : 74 min Top 14"
  },
  {
   "n": "Hugo Trouilloud",

@@ -76,7 +76,8 @@
    "mel"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 116 min Top 14 ; 25-26 : 957 min Pro D2, 2 essais ; 24-25 : 148 min Top 14 ; 23-24 : 707 min Pro D2, 1 essai"
  },
  {
   "n": "Sione Mafileo",
@@ -159,7 +160,8 @@
    "tou"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 103 min Top 14, 1 essai ; 25-26 : 829 min Pro D2, 8 essais ; 24-25 : 860 min Top 14, 6 essais ; 23-24 : 873 min Pro D2, 8 essais"
  },
  {
   "n": "Dave Cherry",
@@ -201,7 +203,8 @@
    "tou"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 58 min Top 14 ; 25-26 : 617 min Pro D2, 4 essais ; 24-25 : 309 min Pro D2, 1 essai"
  },
  {
   "n": "Mills Sanerivi",
@@ -265,7 +268,8 @@
    "tou"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 25-26 : 528 min Pro D2, 2 essais"
  },
  {
   "n": "Edoardo Iachizzi",
@@ -304,7 +308,8 @@
    "tou"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 564 min Top 14, 2 essais ; 25-26 : 1310 min Pro D2 ; 24-25 : 766 min Top 14 ; 23-24 : 886 min Pro D2"
  },
  {
   "n": "Timothé Mézou",
@@ -322,7 +327,8 @@
    "tou"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 387 min Top 14 ; 25-26 : 1079 min Pro D2 ; 24-25 : 406 min Top 14 ; 23-24 : 146 min Pro D2"
  },
  {
   "n": "Thomas Ployet",
@@ -499,7 +505,8 @@
    "vit",
    "end"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 197 min Top 14 ; 25-26 : 1304 min Pro D2, 6 essais ; 24-25 : 1708 min Top 14, 1 essai ; 23-24 : 919 min Pro D2, 3 essais"
  },
  {
   "n": "Juan Bautista Pedemonte",
@@ -536,7 +543,8 @@
    "pas"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 25-26 : 650 min Pro D2, 3 essais ; 24-25 : 1055 min Pro D2, 3 essais ; 23-24 : 1064 min Pro D2, 2 essais"
  },
  {
   "n": "Simi Kuruvoli",
@@ -622,7 +630,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 362 min Top 14 ; 25-26 : 197 min Pro D2 ; 24-25 : 37 min Top 14 ; 23-24 : 314 min Pro D2"
  },
  {
   "n": "Maxime Lafage",
@@ -702,7 +711,8 @@
    "tac"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 14 min Top 14 ; 25-26 : 334 min Pro D2, 2 essais"
  },
  {
   "n": "Ray Nu'u",
@@ -723,7 +733,8 @@
    "evi"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 364 min Top 14, 1 essai ; 25-26 : 1474 min Pro D2, 5 essais ; 24-25 : 1533 min Pro D2, 6 essais ; 23-24 : 1024 min Pro D2, 1 essai"
  },
  {
   "n": "Inia Tabuavou",

@@ -18,7 +18,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 428 min Pro D2 ; 25-26 : 42 min Pro D2 ; 24-25 : 181 min Top 14 ; 23-24 : 938 min Pro D2, 1 essai"
  },
  {
   "n": "Abraham Pole",
@@ -38,7 +39,8 @@
   "weak": [
    "end"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 357 min Pro D2"
  },
  {
   "n": "Loïc Varenne",
@@ -141,7 +143,8 @@
   "weak": [
    "mel"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 105 min Pro D2 ; 24-25 : 561 min Pro D2, 1 essai ; 23-24 : 605 min Pro D2, 1 essai"
  },
  {
   "n": "Thomas Cretu",
@@ -151,7 +154,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 52,
+  "rt": 54,
   "ev": "Espoir; 26-27 1 bench app",
   "tags": [],
   "str": [
@@ -160,7 +163,8 @@
   "weak": [
    "mel"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 93 min Pro D2, 1 essai ; 25-26 : 132 min Pro D2 ; 23-24 : 399 min Pro D2"
  },
  {
   "n": "Daniel Jooste",
@@ -213,7 +217,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 55,
+  "rt": 57,
   "ev": "Espoir; 26-27 1 st at 2 + 2 bench apps",
   "tags": [],
   "str": [
@@ -222,7 +226,8 @@
   "weak": [
    "tou"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 282 min Pro D2, 5 essais ; 23-24 : 33 min Top 14"
  },
  {
   "n": "Clément Bitz",
@@ -297,7 +302,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 59,
+  "rt": 61,
   "ev": "25-26 Narbonne Nationale; 26-27 6 apps/2 st",
   "tags": [],
   "str": [
@@ -306,7 +311,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 442 min Pro D2, 1 essai"
  },
  {
   "n": "Louis Descoux",
@@ -325,7 +331,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 67 min Pro D2 ; 24-25 : 391 min Pro D2 ; 23-24 : 309 min Pro D2"
  },
  {
   "n": "Caleb Timu",
@@ -371,7 +378,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 420 min Pro D2, 2 essais"
  },
  {
   "n": "Chlayton Frans",
@@ -390,7 +398,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 441 min Pro D2, 1 essai"
  },
  {
   "n": "Noa Zinzen",
@@ -409,7 +418,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 544 min Pro D2, 1 essai ; 25-26 : 540 min Pro D2 ; 24-25 : 125 min Top 14"
  },
  {
   "n": "Édouard Richer",
@@ -448,7 +458,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 296 min Pro D2 ; 23-24 : 81 min Pro D2"
  },
  {
   "n": "Loan Lavergne",
@@ -467,7 +478,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 195 min Pro D2 ; 24-25 : 151 min Pro D2 ; 23-24 : 56 min Pro D2"
  },
  {
   "n": "Jeff Gouffan",
@@ -715,7 +727,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 371 min Pro D2"
  },
  {
   "n": "Apisai Naqalevu",
@@ -820,7 +833,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 133 min Pro D2 ; 25-26 : 82 min Pro D2 ; 24-25 : 997 min Pro D2, 2 essais ; 23-24 : 338 min Pro D2, 3 essais"
  },
  {
   "n": "Gabin Pipy",

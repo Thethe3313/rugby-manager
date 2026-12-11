@@ -8,7 +8,8 @@
   "u20": true,
   "rt": 64,
   "pot": 85,
-  "unsure": false
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 503 min Top 14, 1 essai ; 25-26 : 252 min Top 14"
  },
  {
   "n": "Yanis Basse",
@@ -19,7 +20,8 @@
   "u20": true,
   "rt": 59,
   "pot": 78,
-  "unsure": false
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 23 min Top 14 ; 25-26 : 225 min Top 14, 1 essai"
  },
  {
   "n": "Antoine Latrasse",
@@ -30,7 +32,8 @@
   "u20": true,
   "rt": 58,
   "pot": 78,
-  "unsure": false
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 133 min Top 14"
  },
  {
   "n": "Auguste Albuisson",
@@ -74,7 +77,8 @@
   "u20": true,
   "rt": 58,
   "pot": 74,
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 25-26 : 146 min Top 14 ; 24-25 : 110 min Top 14"
  },
  {
   "n": "Liam Couturier",
@@ -96,7 +100,8 @@
   "u20": false,
   "rt": 57,
   "pot": 70,
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 132 min Top 14"
  },
  {
   "n": "Arthur Roche",
@@ -105,9 +110,10 @@
   "by": 2005,
   "nat": "France",
   "u20": false,
-  "rt": 57,
-  "pot": 70,
-  "unsure": true
+  "rt": 59,
+  "pot": 71,
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 227 min Top 14, 1 essai ; 25-26 : 28 min Top 14 ; 24-25 : 3 min Top 14"
  },
  {
   "n": "Lehopa Leota",
@@ -116,9 +122,10 @@
   "by": 2006,
   "nat": "Australia",
   "u20": false,
-  "rt": 53,
-  "pot": 68,
-  "unsure": true
+  "rt": 59,
+  "pot": 72,
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 165 min Top 14 ; 25-26 : 43 min Top 14 ; 24-25 : 26 min Top 14"
  },
  {
   "n": "Maxence Cochard",

@@ -39,9 +39,10 @@
   "by": 2005,
   "nat": "France",
   "u20": true,
-  "rt": 58,
-  "pot": 72,
-  "unsure": true
+  "rt": 61,
+  "pot": 74,
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 126 min Top 14, 2 essais ; 25-26 : 478 min Top 14 ; 24-25 : 368 min Top 14, 4 essais"
  },
  {
   "n": "Owen Erasmus",

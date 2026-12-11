@@ -80,7 +80,8 @@
    "mel"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 207 min Pro D2 ; 25-26 : 592 min Top 14, 1 essai ; 24-25 : 789 min Pro D2 ; 23-24 : 953 min Pro D2"
  },
  {
   "n": "Lucio Sordoni",
@@ -365,7 +366,8 @@
   "weak": [
    "pla"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 439 min Pro D2, 1 essai ; 25-26 : 49 min Pro D2"
  },
  {
   "n": "Noa Kanika",
@@ -488,7 +490,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 52,
+  "rt": 55,
   "ev": "Espoir, no senior record found",
   "tags": [],
   "str": [
@@ -497,7 +499,8 @@
   "weak": [
    "pla"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 108 min Pro D2 ; 25-26 : 444 min Pro D2, 6 essais ; 24-25 : 10 min Top 14"
  },
  {
   "n": "Vaiolini Ekuasi",
@@ -967,7 +970,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 52,
+  "rt": 56,
   "ev": "Espoir, no senior record found",
   "tags": [],
   "str": [
@@ -976,7 +979,8 @@
   "weak": [
    "pla"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 82 min Pro D2 ; 25-26 : 245 min Top 14"
  },
  {
   "n": "Merlin Leflamand",

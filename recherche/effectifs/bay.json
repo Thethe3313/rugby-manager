@@ -151,7 +151,8 @@
    "tac",
    "pla"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 659 min Top 14, 4 essais ; 24-25 : 972 min Top 14, 3 essais ; 23-24 : 980 min Top 14, 7 essais"
  },
  {
   "n": "Cheikh Tiberghien",
@@ -194,7 +195,8 @@
   "weak": [
    "pla"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 25-26 : 880 min Pro D2, 2 essais ; 24-25 : 697 min Pro D2, 1 essai"
  },
  {
   "n": "Sireli Maqala",
@@ -227,7 +229,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 63,
+  "rt": 66,
   "tags": [
    "defender"
   ],
@@ -237,7 +239,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 384 min Top 14, 2 essais ; 25-26 : 853 min Top 14 ; 24-25 : 763 min Top 14, 2 essais ; 23-24 : 1173 min Top 14, 4 essais"
  },
  {
   "n": "Federico Mori",
@@ -275,7 +278,8 @@
   "weak": [
    "pla"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 308 min Pro D2"
  },
  {
   "n": "Manu Tuilagi",
@@ -411,7 +415,8 @@
   "weak": [
    "pie"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 454 min Top 14, 2 essais ; 25-26 : 258 min Top 14"
  },
  {
   "n": "Rodrigo Bruni",
@@ -525,7 +530,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 500 min Top 14 ; 25-26 : 394 min Top 14 ; 24-25 : 1622 min Top 14, 2 essais ; 23-24 : 1128 min Top 14, 4 essais"
  },
  {
   "n": "Baptiste Héguy",
@@ -547,7 +553,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 177 min Top 14 ; 25-26 : 801 min Top 14 ; 24-25 : 732 min Top 14 ; 23-24 : 1316 min Top 14"
  },
  {
   "n": "Rob Leota",
@@ -678,7 +685,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 368 min Top 14 ; 25-26 : 1306 min Top 14 ; 24-25 : 1066 min Pro D2, 1 essai ; 23-24 : 640 min Top 14"
  },
  {
   "n": "Lucas Paulos",
@@ -721,7 +729,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 637 min Top 14, 1 essai ; 25-26 : 87 min Top 14 ; 24-25 : 206 min Top 14, 1 essai ; 23-24 : 207 min Pro D2"
  },
  {
   "n": "Facundo Bosch",
@@ -744,7 +753,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 123 min Top 14, 1 essai ; 25-26 : 903 min Top 14, 2 essais ; 24-25 : 1267 min Top 14, 2 essais ; 23-24 : 857 min Top 14, 5 essais"
  },
  {
   "n": "Guillaume Cramont",
@@ -764,7 +774,8 @@
    "rck"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 407 min Top 14, 5 essais ; 25-26 : 611 min Top 14, 7 essais ; 24-25 : 780 min Top 14, 6 essais ; 23-24 : 1048 min Top 14, 4 essais"
  },
  {
   "n": "Lucas Martin",
@@ -826,7 +837,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 117 min Top 14 ; 25-26 : 453 min Top 14 ; 24-25 : 349 min Top 14 ; 23-24 : 89 min Top 14"
  },
  {
   "n": "Pierre Castillon",
@@ -846,7 +858,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 25-26 : 154 min Top 14 ; 24-25 : 382 min Top 14"
  },
  {
   "n": "Swan Cormenier",
@@ -866,7 +879,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 130 min Top 14 ; 25-26 : 408 min Top 14 ; 24-25 : 1186 min Top 14, 2 essais ; 23-24 : 781 min Top 14"
  },
  {
   "n": "Lasha Macharashvili",
@@ -886,7 +900,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 71 min Top 14 ; 25-26 : 654 min Pro D2 ; 24-25 : 688 min Pro D2 ; 23-24 : 308 min Top 14"
  },
  {
   "n": "Emerick Setiano",

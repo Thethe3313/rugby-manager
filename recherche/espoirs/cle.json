@@ -28,9 +28,10 @@
   "by": 2007,
   "nat": "France",
   "u20": false,
-  "rt": 53,
-  "pot": 72,
-  "unsure": false
+  "rt": 59,
+  "pot": 78,
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 130 min Top 14, 1 essai ; 25-26 : 20 min Top 14"
  },
  {
   "n": "Antoine Chalus-Cercy",
@@ -39,9 +40,10 @@
   "by": 2005,
   "nat": "France",
   "u20": true,
-  "rt": 56,
-  "pot": 70,
-  "unsure": true
+  "rt": 57,
+  "pot": 71,
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 136 min Top 14"
  },
  {
   "n": "Raphaël Payrastre",

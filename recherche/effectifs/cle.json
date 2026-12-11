@@ -19,7 +19,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 427 min Top 14, 2 essais ; 25-26 : 1063 min Top 14, 5 essais ; 24-25 : 854 min Top 14, 2 essais ; 23-24 : 821 min Pro D2, 2 essais"
  },
  {
   "n": "Giorgi Dzmanashvili",
@@ -78,7 +79,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 227 min Top 14 ; 25-26 : 590 min Top 14, 2 essais ; 24-25 : 456 min Top 14 ; 23-24 : 822 min Top 14"
  },
  {
   "n": "Régis Montagne",
@@ -187,7 +189,8 @@
   "weak": [
    "tou"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 141 min Top 14 ; 25-26 : 377 min Pro D2, 2 essais ; 24-25 : 928 min Pro D2, 3 essais ; 23-24 : 338 min Top 14"
  },
  {
   "n": "Thomas Ceyte",
@@ -209,7 +212,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 334 min Top 14, 1 essai ; 25-26 : 1419 min Top 14, 1 essai ; 24-25 : 1653 min Top 14, 3 essais ; 23-24 : 1473 min Top 14, 2 essais"
  },
  {
   "n": "Thibaud Lanen",
@@ -314,7 +318,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 657 min Top 14, 2 essais ; 25-26 : 1121 min Top 14, 1 essai ; 24-25 : 575 min Top 14, 2 essais"
  },
  {
   "n": "Marcos Kremer",
@@ -359,7 +364,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 20 min Top 14 ; 25-26 : 531 min Top 14, 1 essai ; 24-25 : 540 min Pro D2 ; 23-24 : 1233 min Pro D2, 5 essais"
  },
  {
   "n": "Kévin Noah",
@@ -377,7 +383,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 180 min Top 14, 1 essai ; 25-26 : 599 min Pro D2, 3 essais ; 24-25 : 796 min Pro D2, 1 essai ; 23-24 : 918 min Pro D2, 2 essais"
  },
  {
   "n": "Pita-Gus Sowakula",
@@ -647,7 +654,8 @@
   "weak": [
    "pie"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 850 min Top 14, 2 essais ; 25-26 : 1484 min Top 14, 2 essais ; 24-25 : 735 min Pro D2, 5 essais ; 23-24 : 1931 min Pro D2, 4 essais"
  },
  {
   "n": "Bautista Delguy",
@@ -689,7 +697,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 558 min Top 14, 2 essais ; 25-26 : 420 min Top 14, 2 essais ; 24-25 : 314 min Top 14, 1 essai ; 23-24 : 382 min Top 14"
  },
  {
   "n": "Axel Guillaud",

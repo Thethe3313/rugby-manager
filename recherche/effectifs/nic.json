@@ -59,7 +59,8 @@
   "weak": [
    "end"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 223 min Pro D2 ; 24-25 : 334 min Pro D2, 1 essai"
  },
  {
   "n": "Fabio Gonzalez",
@@ -78,7 +79,8 @@
   "weak": [
    "mel"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 156 min Pro D2, 1 essai ; 24-25 : 412 min Pro D2 ; 23-24 : 78 min Pro D2"
  },
  {
   "n": "Nicolás Ciancio",
@@ -152,7 +154,7 @@
   "nat": "South Africa",
   "caps": 0,
   "recent": false,
-  "rt": 57,
+  "rt": 60,
   "ev": "Not in any 26-27 matchday 23 (R1-R6); unverified",
   "tags": [],
   "str": [
@@ -161,7 +163,8 @@
   "weak": [
    "end"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 24-25 : 928 min Pro D2, 1 essai"
  },
  {
   "n": "Beau Farrance",
@@ -180,7 +183,8 @@
   "weak": [
    "end"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 154 min Pro D2, 1 essai ; 25-26 : 552 min Pro D2 ; 24-25 : 510 min Pro D2, 1 essai ; 23-24 : 601 min Pro D2, 1 essai"
  },
  {
   "n": "Zinedine Aouad",
@@ -200,7 +204,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 297 min Pro D2, 1 essai ; 24-25 : 18 min Top 14"
  },
  {
   "n": "Clément Martinez",
@@ -275,7 +280,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 58,
+  "rt": 61,
   "ev": "24-25 Nice PD2 starter at 2; not in 26-27 matchday 23s",
   "tags": [],
   "str": [
@@ -284,7 +289,8 @@
   "weak": [
    "tou"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 24-25 : 1065 min Pro D2, 5 essais"
  },
  {
   "n": "Baptiste Moreno",
@@ -294,7 +300,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 56,
+  "rt": 59,
   "ev": "Not in any 26-27 matchday 23 (R1-R6); unverified",
   "tags": [],
   "str": [
@@ -303,7 +309,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 77 min Pro D2 ; 25-26 : 1071 min Pro D2, 7 essais"
  },
  {
   "n": "Joel Kpoku",
@@ -415,7 +422,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 201 min Pro D2 ; 25-26 : 217 min Top 14, 1 essai"
  },
  {
   "n": "Thibaud Rey",
@@ -434,7 +442,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 25-26 : 70 min Pro D2 ; 24-25 : 943 min Pro D2"
  },
  {
   "n": "Bastien Berenguel",
@@ -707,7 +716,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 55,
+  "rt": 57,
   "ev": "Signed 2025 from SAXV; 26-27 1 bench app",
   "tags": [],
   "str": [
@@ -716,7 +725,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 185 min Pro D2 ; 24-25 : 592 min Pro D2, 1 essai ; 23-24 : 505 min Pro D2, 1 essai"
  },
  {
   "n": "Francis Saili",
@@ -848,7 +858,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 285 min Pro D2, 1 essai ; 25-26 : 12 min Pro D2 ; 24-25 : 628 min Pro D2, 2 essais"
  },
  {
   "n": "Samuel Bielle-Biarrey",
@@ -956,7 +967,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 594 min Pro D2, 2 essais ; 23-24 : 87 min Top 14"
  },
  {
   "n": "Julien Farnoux",

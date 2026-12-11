@@ -493,7 +493,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 326 min Top 14 ; 25-26 : 629 min Top 14, 4 essais ; 24-25 : 199 min Pro D2 ; 23-24 : 1169 min Pro D2, 5 essais"
  },
  {
   "n": "Kyllian Ringuet",
@@ -764,7 +765,8 @@
    "pla"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 134 min Top 14 ; 25-26 : 1135 min Pro D2, 3 essais ; 24-25 : 1258 min Pro D2, 5 essais ; 23-24 : 594 min Pro D2, 4 essais"
  },
  {
   "n": "Jack Goodhue",

@@ -85,7 +85,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 186 min Pro D2 ; 25-26 : 468 min Pro D2 ; 24-25 : 944 min Pro D2 ; 23-24 : 749 min Pro D2"
  },
  {
   "n": "David Lolohea",
@@ -149,7 +150,8 @@
   "weak": [
    "tou"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 158 min Pro D2 ; 25-26 : 412 min Pro D2, 3 essais ; 24-25 : 241 min Pro D2 ; 23-24 : 265 min Top 14"
  },
  {
   "n": "Paul Laperne",
@@ -470,7 +472,8 @@
   "weak": [
    "pla"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 565 min Pro D2, 1 essai ; 25-26 : 298 min Pro D2, 2 essais ; 24-25 : 138 min Pro D2, 1 essai"
  },
  {
   "n": "Julien Laveran",
@@ -718,7 +721,8 @@
   "weak": [
    "dec"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 83 min Pro D2, 1 essai ; 25-26 : 482 min Pro D2, 1 essai ; 24-25 : 944 min Pro D2, 3 essais ; 23-24 : 866 min Pro D2, 2 essais"
  },
  {
   "n": "Jekope Savou",

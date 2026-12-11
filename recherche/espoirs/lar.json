@@ -8,7 +8,8 @@
   "u20": true,
   "rt": 63,
   "pot": 83,
-  "unsure": false
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 17 min Pro D2 ; 25-26 : 242 min Top 14 ; 24-25 : 153 min Top 14"
  },
  {
   "n": "Diego Jurd",
@@ -19,7 +20,8 @@
   "u20": true,
   "rt": 61,
   "pot": 80,
-  "unsure": false
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 106 min Top 14 ; 25-26 : 254 min Top 14"
  },
  {
   "n": "Valentin Bouju",
@@ -28,9 +30,10 @@
   "by": 2007,
   "nat": "France",
   "u20": false,
-  "rt": 60,
-  "pot": 80,
-  "unsure": true
+  "rt": 61,
+  "pot": 81,
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 585 min Top 14, 2 essais"
  },
  {
   "n": "Zak Price",
@@ -41,7 +44,8 @@
   "u20": true,
   "rt": 58,
   "pot": 79,
-  "unsure": false
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 66 min Top 14"
  },
  {
   "n": "Charles Kanté-Samba",
@@ -50,9 +54,10 @@
   "by": 2005,
   "nat": "France",
   "u20": true,
-  "rt": 61,
-  "pot": 76,
-  "unsure": false
+  "rt": 65,
+  "pot": 78,
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 435 min Top 14, 1 essai ; 25-26 : 1157 min Top 14, 1 essai ; 24-25 : 72 min Top 14"
  },
  {
   "n": "Nathan Bollengier",
@@ -61,9 +66,10 @@
   "by": 2004,
   "nat": "France",
   "u20": false,
-  "rt": 57,
-  "pot": 67,
-  "unsure": true
+  "rt": 61,
+  "pot": 69,
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 234 min Top 14 ; 25-26 : 214 min Top 14, 3 essais ; 24-25 : 40 min Top 14 ; 23-24 : 327 min Top 14, 2 essais"
  },
  {
   "n": "Peni Torau Vuetimaiwai",
@@ -72,9 +78,10 @@
   "by": 2006,
   "nat": "Fiji",
   "u20": false,
-  "rt": 54,
-  "pot": 70,
-  "unsure": true
+  "rt": 57,
+  "pot": 72,
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 82 min Top 14"
  },
  {
   "n": "Christian Luaki",
@@ -83,9 +90,10 @@
   "by": 2004,
   "nat": "France",
   "u20": false,
-  "rt": 54,
-  "pot": 66,
-  "unsure": true
+  "rt": 57,
+  "pot": 68,
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 25-26 : 139 min Pro D2"
  },
  {
   "n": "Maxence Ligeron-Borg",

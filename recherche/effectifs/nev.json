@@ -80,7 +80,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 336 min Pro D2 ; 25-26 : 987 min Pro D2"
  },
  {
   "n": "Henzo Kiteau",
@@ -507,7 +508,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 59,
+  "rt": 62,
   "ev": "Ex-Albi (Nationale); 26-27 Nev 5 apps/345 min, starting",
   "tags": [],
   "str": [
@@ -517,7 +518,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 719 min Pro D2"
  },
  {
   "n": "Mahamadou Coulibaly",
@@ -699,7 +701,7 @@
   "nat": "France",
   "caps": 0,
   "recent": false,
-  "rt": 57,
+  "rt": 60,
   "ev": "Ex-Mâcon; joined 2025; 26-27 Nev 3 st (10/15), 1 tr",
   "tags": [],
   "str": [
@@ -710,7 +712,8 @@
    "sfr",
    "pla"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 399 min Pro D2, 3 essais"
  },
  {
   "n": "Liam Turner",
@@ -775,7 +778,8 @@
   "weak": [
    "pie"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 471 min Pro D2 ; 25-26 : 843 min Pro D2, 4 essais"
  },
  {
   "n": "Noa Pommelet",
@@ -814,7 +818,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 139 min Pro D2 ; 23-24 : 605 min Pro D2"
  },
  {
   "n": "Perry Mayo",

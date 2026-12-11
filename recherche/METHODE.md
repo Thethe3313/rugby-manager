@@ -42,3 +42,8 @@ Identifiants des clubs :
 - Traiter en priorité les joueurs `unsure: true`, puis les joueurs signalés par Théophile.
 - Garder la même grille de calibrage pour que les clubs restent comparables entre eux.
 - Après modification, régénérer `REAL` et `REALY` dans le jeu à partir de ces fichiers. Garder le même ordre de champs (voir `CLAUDE.md`) et retirer des espoirs les noms déjà présents dans un effectif pro.
+
+## Vérification par le temps de jeu (décembre 2026)
+Source : pages officielles `top14.lnr.fr` / `prod2.lnr.fr` (`/club/<club>/effectif-staff`, puis la fiche de chaque joueur, qui donne matchs et minutes saison par saison). Le champ `verif` des JSON garde les chiffres utilisés.
+- Pros `unsure` : note attendue d'après les minutes (2025-26 50 %, 2024-25 30 %, 2023-24 20 %, saison en cours pour 30 % du total). Si elle dépasse la note d'au moins 3 : hausse de 60 % de l'écart, +5 au maximum (74 au plus en Top 14, 70 en Pro D2). Aucune baisse : le site ne signale pas les blessures. `unsure` passe à `false` à partir de 300 minutes ou de deux saisons de données.
+- Espoirs ayant joué en pro (2025-26 et saison en cours, minutes de Pro D2 comptées aux trois quarts) : note plancher 57 (dès 60 min), 59 (150), 61 (350), 63 (700), 65 (1200), +7 au maximum ; potentiel relevé en proportion, au moins 78 pour un joueur né en 2007 ou après avec 150 minutes.

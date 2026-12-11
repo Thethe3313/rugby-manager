@@ -226,7 +226,8 @@
   "weak": [
    "vit"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 354 min Pro D2, 2 essais"
  },
  {
   "n": "Pierre Jouvin",
@@ -424,7 +425,8 @@
    "tac"
   ],
   "weak": [],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 626 min Pro D2, 2 essais ; 25-26 : 116 min Pro D2 ; 24-25 : 1138 min Pro D2, 1 essai ; 23-24 : 1045 min Pro D2, 1 essai"
  },
  {
   "n": "Enzo Sérieyssol",
@@ -511,7 +513,8 @@
   "weak": [
    "pla"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 613 min Pro D2, 2 essais ; 24-25 : 43 min Top 14, 1 essai"
  },
  {
   "n": "Romain Delemarle",
@@ -530,7 +533,8 @@
   "weak": [
    "pui"
   ],
-  "unsure": true
+  "unsure": false,
+  "verif": "LNR, décembre 2026 : 26-27 : 357 min Pro D2"
  },
  {
   "n": "Hugo Bouyssou",
